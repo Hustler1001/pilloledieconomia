@@ -686,9 +686,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-11-28-slot04-domanda": {
+   "ids": [
+    "2126834303027888216"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-11-28-slot05-complotto-oro": {
+   "ids": [
+    "2126834314302120262"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-11-28": 2
+  "2026-11-29": 2
  }
 }
