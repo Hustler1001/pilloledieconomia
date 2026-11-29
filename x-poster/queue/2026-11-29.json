@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2026-11-29-slot01-fatturato-industria",
+  "when": "2026-11-29T09:00:00+01:00",
+  "images": [
+   "img/2026-11-29-slot01.png"
+  ],
+  "text": "Industria, settembre su un anno prima: fatturato +5,6% in valore, ma -1,8% in volume. Tradotto: si incassa di più vendendo meno roba. Quando leggi \"vendite in crescita\", chiedi sempre se sono euro o quantità.\nFonte: Istat (27/11/2026)"
+ },
+ {
+  "id": "2026-11-29-slot02-spese-annuali",
+  "when": "2026-11-29T13:00:00+01:00",
+  "images": [
+   "img/2026-11-29-slot02.png"
+  ],
+  "text": "RC auto 500 €, bollo 220 €, regali 360 €, vacanze 900 €: 1.980 € l'anno. Divisi per 12 sono 165 € al mese da tenere da parte. Così la scadenza smette di sembrare un agguato.\nEsempio calcolato, importi ipotetici."
+ },
+ {
+  "id": "2026-11-29-slot03-thread-inflazione-personale",
+  "when": "2026-11-29T17:00:00+01:00",
+  "images": [
+   "img/2026-11-29-slot03.png"
+  ],
+  "text": "Inflazione a ottobre: +5,5%. La tua però può essere molto diversa: dipende da dove vanno i tuoi soldi. Due famiglie, stessa spesa di 1.500 € al mese, conti nel thread.\nFonte: Istat (17/11/2026)",
+  "thread": [
+   {
+    "text": "Gli ingredienti, variazione su un anno: beni energetici +31,9%, carrello della spesa +2,3%. Per tutto il resto usiamo un +2% ipotetico. Ogni voce pesa per quanto la paghi tu.\nFonte: Istat, ottobre 2026",
+    "images": []
+   },
+   {
+    "text": "Famiglia A: un anno fa 150 € di energia, 450 € di carrello, 900 € di altro. Oggi, per le stesse cose: 197,85 + 460,35 + 918 = 1.576,20 €. Sono 76,20 € in più al mese, cioè +5,08%.\nEsempio calcolato",
+    "images": []
+   },
+   {
+    "text": "Famiglia B spende di più in energia: 300 €, poi 450 € di carrello e 750 € di altro. Oggi: 395,70 + 460,35 + 765 = 1.621,05 €. Sono 121,05 € in più al mese: +8,07%.\nEsempio calcolato",
+    "images": []
+   },
+   {
+    "text": "Stessa spesa di partenza, conto diverso: 538,20 € di differenza in un anno, se i prezzi restano quelli. La media nazionale è utile, ma non conosce la tua caldaia.\nEsempio semplificato. Informazione generale, non consulenza",
+    "images": []
+   },
+   {
+    "text": "Domani l'Istat pubblica la stima provvisoria di novembre. Intanto: quale voce ti è salita di più in casa, energia, spesa al supermercato o altro?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-slot04-domanda-monetine",
+  "when": "2026-11-29T20:00:00+01:00",
+  "images": [],
+  "text": "Domanda da domenica sera: che fine fanno le tue monetine? Salvadanaio, tasca del cappotto fino al prossimo inverno o spese subito al bar?"
+ },
+ {
+  "id": "2026-11-29-slot05-complotto-bce-privata",
+  "when": "2026-11-29T22:00:00+01:00",
+  "images": [
+   "img/2026-11-29-slot05.png"
+  ],
+  "text": "COMPLOTTO DEL GIORNO: \"la BCE è di banchieri privati\". FALSA. Per Statuto il capitale è sottoscritto e detenuto solo dalle banche centrali nazionali UE. Utile: max 20% a riserva, il resto a loro. Dubbio comprensibile, ma la norma è chiara.\nFonte: Statuto BCE, art. 28 e 33"
+ }
+]

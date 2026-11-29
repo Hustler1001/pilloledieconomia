@@ -104,3 +104,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-11-28 · Mito estinzione anticipata prestito · 8.000 € 48 mesi TAN 8%, dopo 24 rate: interessi evitati 369 €, indennizzo max 43 €, netto ~326 € · Banca d'Italia + calcolato, ipotetico
 - 2026-11-28 · Domanda ai lettori: primo stipendio o paghetta · nessun dato
 - 2026-11-28 · Complotto del giorno: l'oro italiano è sparito · FALSA, 2.452 t, 1.100 in Italia (44,86%), 1.061,5 USA · Banca d'Italia
+- 2026-11-29 · Fatturato industria settembre 2026 · +5,6% valore, -1,8% volume su anno · Istat (27/11/2026)
+- 2026-11-29 · Spese annuali divise per 12 · 1.980 €/anno = 165 €/mese · calcolato, ipotetico
+- 2026-11-29 · Thread inflazione personale · 1.500 €/mese: +76,20 € (+5,08%) vs +121,05 € (+8,07%) · Istat (17/11/2026) + calcolato, resto +2% ipotetico
+- 2026-11-29 · Domanda ai lettori: che fine fanno le monetine · nessun dato
+- 2026-11-29 · Complotto del giorno: la BCE è di banchieri privati · FALSA, capitale solo alle banche centrali nazionali, max 20% utile a riserva · Statuto SEBC/BCE art. 28.2 e 33.1
