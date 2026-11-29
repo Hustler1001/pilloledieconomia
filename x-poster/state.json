@@ -700,9 +700,32 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-11-29-slot01-fatturato-industria": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-11-29-slot02-spese-annuali": {
+   "ids": [
+    "2127083205295792519"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-11-29-slot03-thread-inflazione-personale": {
+   "ids": [
+    "2127083216477786434",
+    "2127083226384814330",
+    "2127083236040044679",
+    "2127083245640835273",
+    "2127083255249965242",
+    "2127083264783663224"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-11-29": 2
+  "2026-11-29": 4
  }
 }
