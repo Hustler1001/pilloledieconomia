@@ -723,9 +723,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-11-29-slot04-domanda-monetine": {
+   "ids": [
+    "2127176331104317790"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-11-29-slot05-complotto-bce-privata": {
+   "ids": [
+    "2127176341980123163"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-11-29": 4
+  "2026-11-29": 6
  }
 }
