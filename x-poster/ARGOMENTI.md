@@ -109,3 +109,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-11-29 · Thread inflazione personale · 1.500 €/mese: +76,20 € (+5,08%) vs +121,05 € (+8,07%) · Istat (17/11/2026) + calcolato, resto +2% ipotetico
 - 2026-11-29 · Domanda ai lettori: che fine fanno le monetine · nessun dato
 - 2026-11-29 · Complotto del giorno: la BCE è di banchieri privati · FALSA, capitale solo alle banche centrali nazionali, max 20% utile a riserva · Statuto SEBC/BCE art. 28.2 e 33.1
+- 2026-11-30 · Prestiti area euro ottobre 2026 · famiglie +3,1%, imprese +4,5% (da 4,3%) · BCE (26/11/2026)
+- 2026-11-30 · Ore di lavoro per un acquisto · 1.600 € / 160 ore = 10 €/h, 650 € = 65 ore · calcolato, ipotetico
+- 2026-11-30 · Thread tredicesima netta · 2.000 € lordi → 1.398,47 €; 3.000 € → 2.058,61 € · NoiPA, art. 23 DPR 600/1973 + calcolato
+- 2026-11-30 · Domanda ai lettori: busta paga, voce per voce o solo netto · nessun dato
+- 2026-11-30 · Complotto del giorno: debito tutto in mano straniera · FALSA, non residenti ~36,5% a luglio 2026 (1.171 su 3.207 mld) · Banca d'Italia (15/10/2026)

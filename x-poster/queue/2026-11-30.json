@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2026-11-30-slot01-bce-prestiti",
+  "when": "2026-11-30T09:00:00+01:00",
+  "images": [
+   "img/2026-11-30-slot01.png"
+  ],
+  "text": "Credito nell'area euro a ottobre, su un anno prima: alle famiglie +3,1%, lo stesso passo di settembre; alle imprese +4,5%, da 4,3%. Chi accelera, stavolta, sono le aziende.\nDato dell'area euro, non solo Italia.\nFonte: BCE (26/11/2026)"
+ },
+ {
+  "id": "2026-11-30-slot02-ore-di-lavoro",
+  "when": "2026-11-30T13:00:00+01:00",
+  "images": [
+   "img/2026-11-30-slot02.png"
+  ],
+  "text": "Cyber Monday: prima del clic, traduci il prezzo in tempo. 1.600 € netti per 160 ore fanno 10 € l'ora. Un acquisto da 650 € ti costa 65 ore, più di 8 giornate di lavoro. Lo vuoi ancora così tanto?\nEsempio calcolato, importi ipotetici."
+ },
+ {
+  "id": "2026-11-30-slot03-thread-tredicesima",
+  "when": "2026-11-30T17:00:00+01:00",
+  "images": [
+   "img/2026-11-30-slot03.png"
+  ],
+  "text": "Tredicesima in arrivo, e il netto spesso delude: di solito è più leggero di un normale stipendio, a parità di lordo. Nessun mistero e nessuna tassa speciale. Il conto, passo per passo, nel thread.\nFonte: NoiPA (MEF)",
+  "thread": [
+   {
+    "text": "Il punto: sulla tredicesima paghi contributi e IRPEF, ma il datore di lavoro non applica detrazioni. Quelle sono annuali e vengono distribuite sugli stipendi mensili. L'IRPEF si calcola con gli scaglioni rapportati a un mese.\nFonte: art. 23 DPR 600/1973",
+    "images": []
+   },
+   {
+    "text": "Lordo 2.000 €, contributi ipotizzati al 9,19%: 183,80 €. Imponibile 1.816,20 €. IRPEF al 23%: 417,73 €. Restano 1.398,47 €. Dal lordo se ne va circa il 30%.\nEsempio calcolato e semplificato",
+    "images": []
+   },
+   {
+    "text": "Lordo 3.000 €: contributi 275,70, imponibile 2.724,30. Primi 2.333,33 € al 23% = 536,67; il resto al 33% = 129,02. IRPEF totale 665,69 €, netto 2.058,61 €. Il 33% tocca solo la fetta sopra la soglia.\nEsempio calcolato",
+    "images": []
+   },
+   {
+    "text": "La busta vera può differire: contributi di settore, assenze, conguaglio. Per gli statali NoiPA indica l'IRPEF all'aliquota massima. Per il tuo caso guarda il cedolino.\nInformazione generale, non consulenza",
+    "images": []
+   },
+   {
+    "text": "E tu la tredicesima la stimavi uguale a uno stipendio normale, più bassa o non hai mai fatto il confronto?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-slot04-domanda-cedolino",
+  "when": "2026-11-30T20:00:00+01:00",
+  "images": [],
+  "text": "Arriva la busta paga: leggi voce per voce, salti dritto al netto in fondo oppure la apri solo quando i conti non tornano?"
+ },
+ {
+  "id": "2026-11-30-slot05-complotto-debito-estero",
+  "when": "2026-11-30T22:00:00+01:00",
+  "images": [
+   "img/2026-11-30-slot05.png"
+  ],
+  "text": "COMPLOTTO DEL GIORNO: \"il debito italiano è tutto in mano straniera\". FALSA. A luglio 2026 i non residenti ne avevano circa il 36,5%: 1.171 miliardi su 3.207. Il resto è di residenti, Banca d'Italia inclusa. Quota grossa, dubbio capibile.\nFonte: Banca d'Italia"
+ }
+]
