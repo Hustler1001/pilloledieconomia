@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-01-slot01-inps-retribuzioni",
+  "when": "2026-12-01T09:00:00+01:00",
+  "images": [
+   "img/2026-12-01-slot01.png"
+  ],
+  "text": "Dipendenti privati nel 2025 (esclusi agricoli e domestici): quasi 18 milioni, in media 25.176 € l'anno, +2,8%. Uomini 28.673, donne 20.502: 8.171 € di distanza. È una media, dentro ci sono lavori e durate molto diverse.\nFonte: INPS (24/11/2026)"
+ },
+ {
+  "id": "2026-12-01-slot02-spese-sanitarie",
+  "when": "2026-12-01T13:00:00+01:00",
+  "images": [
+   "img/2026-12-01-slot02.png"
+  ],
+  "text": "600 € di spese sanitarie nell'anno: il 19% si calcola solo oltre 129,11 €. Quindi 470,89 × 19% = 89,47 € di detrazione, non 114. Ti restano a carico 510,53 €, se hai abbastanza IRPEF.\nEsempio calcolato. Fonte: Agenzia delle Entrate"
+ },
+ {
+  "id": "2026-12-01-slot03-mito-reso-negozio",
+  "when": "2026-12-01T17:00:00+01:00",
+  "images": [
+   "img/2026-12-01-slot03.png"
+  ],
+  "text": "Mito: \"se cambio idea, il negozio deve riprendersi tutto\". Falso. Il recesso di legge, di norma 14 giorni, vale per acquisti online o fuori dai locali. In negozio, senza difetti, decide la politica del venditore: chiedi prima di pagare.\nFonte: MIMIT"
+ },
+ {
+  "id": "2026-12-01-slot04-domanda-lista-spesa",
+  "when": "2026-12-01T20:00:00+01:00",
+  "images": [],
+  "text": "Davanti al carrello che tipo sei: lista scritta e rispettata, lista scritta e poi ignorata, oppure vai a istinto e alla cassa ti sorprendi?"
+ },
+ {
+  "id": "2026-12-01-slot05-complotto-conti-dormienti",
+  "when": "2026-12-01T22:00:00+01:00",
+  "images": [
+   "img/2026-12-01-slot05.png"
+  ],
+  "text": "COMPLOTTO DEL GIORNO: \"lo Stato si prende i conti fermi\". IN PARTE VERA: le somme dei conti dormienti vanno davvero in un Fondo, da qui il timore. Ma hai 10 anni dal trasferimento per chiedere il rimborso a Consap, anche da solo.\nFonte: Consap, L. 266/2005"
+ }
+]

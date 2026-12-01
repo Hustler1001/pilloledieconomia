@@ -114,3 +114,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-11-30 · Thread tredicesima netta · 2.000 € lordi → 1.398,47 €; 3.000 € → 2.058,61 € · NoiPA, art. 23 DPR 600/1973 + calcolato
 - 2026-11-30 · Domanda ai lettori: busta paga, voce per voce o solo netto · nessun dato
 - 2026-11-30 · Complotto del giorno: debito tutto in mano straniera · FALSA, non residenti ~36,5% a luglio 2026 (1.171 su 3.207 mld) · Banca d'Italia (15/10/2026)
+- 2026-12-01 · Retribuzioni dipendenti privati non agricoli 2025 · 17.994.310, media 25.176 € (+2,8%), uomini 28.673, donne 20.502 · INPS (24/11/2026)
+- 2026-12-01 · Detrazione spese sanitarie 600 € · 19% oltre 129,11 € = 89,47 € · Agenzia delle Entrate + calcolato
+- 2026-12-01 · Mito reso obbligatorio in negozio · FALSO, recesso di norma 14 giorni solo a distanza/fuori locali · MIMIT, art. 52 Codice del consumo
+- 2026-12-01 · Domanda ai lettori: lista della spesa · nessun dato
+- 2026-12-01 · Complotto del giorno: lo Stato si prende i conti fermi (dormienti) · IN PARTE VERA, Fondo, rimborso entro 10 anni dalla devoluzione · Consap, L. 266/2005
