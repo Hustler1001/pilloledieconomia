@@ -748,9 +748,21 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-11-30-slot03-thread-tredicesima": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-11-30-slot04-domanda-cedolino": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-11-30-slot05-complotto-debito-estero": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-11-30": 1
+  "2026-12-01": 0
  }
 }
