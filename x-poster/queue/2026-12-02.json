@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-02-slot01-pressione-fiscale-ii-trim",
+  "when": "2026-12-02T09:00:00+01:00",
+  "images": [
+   "img/2026-12-02-slot01.png"
+  ],
+  "text": "Secondo trimestre 2026: pressione fiscale al 43,5% del PIL, +0,5 punti sul 43,0% di un anno prima. Nello stesso trimestre il potere d'acquisto delle famiglie è sceso dello 0,9% e la propensione al risparmio è al 6,7%.\nFonte: Istat"
+ },
+ {
+  "id": "2026-12-02-slot02-abbonamento-annuale",
+  "when": "2026-12-02T13:00:00+01:00",
+  "images": [
+   "img/2026-12-02-slot02.png"
+  ],
+  "text": "Abbonamento a 9,99 € al mese o 99 € l'anno? Mensile: 119,88 € in 12 mesi. Annuale: 99 €. Differenza 20,88 €, cioè il 17,4% in meno, ma paghi tutto subito e se disdici prima non rientri.\nEsempio calcolato."
+ },
+ {
+  "id": "2026-12-02-slot03-thread-sconti",
+  "when": "2026-12-02T17:00:00+01:00",
+  "images": [
+   "img/2026-12-02-slot03.png"
+  ],
+  "text": "Due sconti non si sommano. Un -30% seguito da un -20% non fa -50%. Prezzo 100 €: dopo il 30% paghi 70 €, dopo il 20% su 70 paghi 56 €. Sconto vero: 44%.\nEsempio calcolato. Informazione generale, non consulenza. 🧵",
+  "thread": [
+   {
+    "text": "Anche le percentuali opposte non si annullano. Prezzo 100 € che sale del 20% diventa 120 €. Se poi scende del 20% va a 96 €, non a 100. Il 20% si applica a una base diversa. Esempio calcolato.",
+    "images": []
+   },
+   {
+    "text": "\"3x2\" sembra un'offerta generica, ma il conto è semplice: paghi 2 oggetti su 3, quindi lo sconto è 1/3, cioè 33,3%. Il \"secondo al 50%\" su due oggetti vale invece il 25% di sconto totale.",
+    "images": []
+   },
+   {
+    "text": "Al contrario: dopo uno sconto del 25%, un prezzo di 100 € diventa 75 €. Per tornare a 100 € non basta +25%: serve +33,3%, perché 75 × 1,3333 = 100. Esempio calcolato.",
+    "images": []
+   },
+   {
+    "text": "Regola pratica: calcola sempre il prezzo finale in euro, non guardare solo il numero grande. Quale offerta ti ha confuso di più? Il \"3x2\", gli sconti a cascata o il \"fino a -70%\"?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-slot04-domanda-black-friday",
+  "when": "2026-12-02T20:00:00+01:00",
+  "images": [],
+  "text": "Il Black Friday è appena passato. Ti è capitato di comprare qualcosa che non ti serviva solo perché era scontato? Sì, spesso, ogni tanto oppure mai?"
+ },
+ {
+  "id": "2026-12-02-slot05-complotto-lire",
+  "when": "2026-12-02T22:00:00+01:00",
+  "images": [
+   "img/2026-12-02-slot05.png"
+  ],
+  "text": "COMPLOTTO DEL GIORNO: \"le lire non cambiate sono sparite, nessuno ti dice dove\". MANCA IL CONTESTO: la prescrizione a favore dello Stato è nel DL 201/2011, art. 26; nel 2015 la Consulta ha fissato il termine al 28/02/2012.\nFonte: Banca d'Italia"
+ }
+]

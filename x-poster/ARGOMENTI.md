@@ -119,3 +119,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-01 · Mito reso obbligatorio in negozio · FALSO, recesso di norma 14 giorni solo a distanza/fuori locali · MIMIT, art. 52 Codice del consumo
 - 2026-12-01 · Domanda ai lettori: lista della spesa · nessun dato
 - 2026-12-01 · Complotto del giorno: lo Stato si prende i conti fermi (dormienti) · IN PARTE VERA, Fondo, rimborso entro 10 anni dalla devoluzione · Consap, L. 266/2005
+- 2026-12-02 · Pressione fiscale II trim. 2026 · 43,5% (43,0% un anno prima), risparmio famiglie 6,7%, potere d'acquisto -0,9% · Istat
+- 2026-12-02 · Abbonamento 9,99 €/mese o 99 €/anno · 119,88 vs 99 €, -20,88 € (-17,4%) · calcolato
+- 2026-12-02 · Thread sconti a cascata · 30%+20% = 44%; +20%/-20% = 96 €; 3x2 = 33,3%; dopo -25% serve +33,3% · calcolato
+- 2026-12-02 · Domanda ai lettori: acquisti inutili per lo sconto Black Friday · nessun dato
+- 2026-12-02 · Complotto del giorno: lire non cambiate sparite · MANCA IL CONTESTO, prescrizione a favore dello Stato DL 201/2011 art. 26, termine 28/02/2012 dopo Corte cost. 2015 · Banca d'Italia
