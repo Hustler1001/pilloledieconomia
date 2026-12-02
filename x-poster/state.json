@@ -760,9 +760,29 @@
   "2026-11-30-slot05-complotto-debito-estero": {
    "failed": "troppo in ritardo, saltato",
    "ids": []
+  },
+  "2026-12-01-slot01-inps-retribuzioni": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-01-slot02-spese-sanitarie": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-01-slot03-mito-reso-negozio": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-01-slot04-domanda-lista-spesa": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-01-slot05-complotto-conti-dormienti": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-01": 0
+  "2026-12-02": 0
  }
 }
