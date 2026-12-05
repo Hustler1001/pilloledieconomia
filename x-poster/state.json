@@ -817,9 +817,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-05-slot03-mito-garanzia-un-anno": {
+   "ids": [
+    "2129311074445087194"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-05-slot04-domanda-pranzo-lavoro": {
+   "ids": [
+    "2129311084301668455"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-05": 2
+  "2026-12-05": 4
  }
 }
