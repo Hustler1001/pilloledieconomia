@@ -803,9 +803,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-05-slot01-tassi-mutui-area-euro": {
+   "ids": [
+    "2129185005083787328"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-05-slot02-stufetta-elettrica": {
+   "ids": [
+    "2129185016093774093"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-03": 1
+  "2026-12-05": 2
  }
 }
