@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-05-slot01-tassi-mutui-area-euro",
+  "when": "2026-12-05T09:00:00+01:00",
+  "text": "Comprare casa a debito nell'area euro è costato un po' di più: a ottobre il costo medio dei nuovi mutui è salito al 3,71%, 9 punti base sopra settembre. È una media: il tuo preventivo può essere diverso.\nFonte: BCE",
+  "images": [
+   "img/2026-12-05-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-05-slot02-stufetta-elettrica",
+  "when": "2026-12-05T13:00:00+01:00",
+  "text": "La stufetta \"tanto la accendo poco\". 2.000 W per 3 ore al giorno fanno 6 kWh. In 30 giorni: 180 kWh. A 0,30 € per kWh sono 54 €, 1,80 € al giorno.\nEsempio calcolato con prezzo ipotetico: controlla il tuo in bolletta.",
+  "images": [
+   "img/2026-12-05-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-05-slot03-mito-garanzia-un-anno",
+  "when": "2026-12-05T17:00:00+01:00",
+  "text": "\"La garanzia dura un anno, poi ti arrangi\". Falso: per i beni nuovi comprati da consumatore sono 2 anni dalla consegna, e risponde il venditore. Se il difetto esce nel primo anno, si presume ci fosse già.\nFonte: MIMIT\nInformazione generale, non consulenza",
+  "images": [
+   "img/2026-12-05-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-05-slot04-domanda-pranzo-lavoro",
+  "when": "2026-12-05T20:00:00+01:00",
+  "text": "Pausa pranzo, al lavoro o a scuola: ti porti qualcosa da casa, compri fuori o dipende da come ti svegli? E hai mai fatto il conto di quanto spendi in un mese?",
+  "images": []
+ },
+ {
+  "id": "2026-12-05-slot05-complotto-contante-in-casa",
+  "when": "2026-12-05T22:00:00+01:00",
+  "text": "Vero o falso? \"Ormai è vietato tenere in casa 5.000 € o più in contanti\". FALSA. L'art. 49 del D.Lgs. 231/2007 vieta di passare contante da 5.000 € in su tra soggetti diversi: non fissa un tetto a quanto ne conservi. Il dubbio è comprensibile.\nFonte: D.Lgs. 231/2007",
+  "images": [
+   "img/2026-12-05-slot05.png"
+  ]
+ }
+]

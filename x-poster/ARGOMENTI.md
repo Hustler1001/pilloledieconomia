@@ -124,3 +124,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-02 · Thread sconti a cascata · 30%+20% = 44%; +20%/-20% = 96 €; 3x2 = 33,3%; dopo -25% serve +33,3% · calcolato
 - 2026-12-02 · Domanda ai lettori: acquisti inutili per lo sconto Black Friday · nessun dato
 - 2026-12-02 · Complotto del giorno: lire non cambiate sparite · MANCA IL CONTESTO, prescrizione a favore dello Stato DL 201/2011 art. 26, termine 28/02/2012 dopo Corte cost. 2015 · Banca d'Italia
+- 2026-12-05 · Costo mutui casa area euro ottobre 2026 · 3,71%, +9 punti base · BCE (2/12/2026)
+- 2026-12-05 · Stufetta 2.000 W 3 ore x 30 giorni · 180 kWh, 54 € (0,30 €/kWh ipotetico) · calcolato
+- 2026-12-05 · Mito garanzia di un anno · FALSO, beni nuovi 2 anni, risponde il venditore · MIMIT
+- 2026-12-05 · Domanda ai lettori: pausa pranzo da casa o fuori · nessun dato
+- 2026-12-05 · Complotto del giorno: vietato tenere 5.000 € in casa · FALSA, divieto di trasferimento tra soggetti diversi · D.Lgs. 231/2007 art. 49
