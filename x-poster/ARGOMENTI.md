@@ -129,3 +129,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-05 · Mito garanzia di un anno · FALSO, beni nuovi 2 anni, risponde il venditore · MIMIT
 - 2026-12-05 · Domanda ai lettori: pausa pranzo da casa o fuori · nessun dato
 - 2026-12-05 · Complotto del giorno: vietato tenere 5.000 € in casa · FALSA, divieto di trasferimento tra soggetti diversi · D.Lgs. 231/2007 art. 49
+- 2026-12-06 · PIL III trimestre 2026 rivisto · +0,1% t/t, +0,9% a/a, investimenti -0,7%, export -0,8% · Istat (1/12/2026)
+- 2026-12-06 · Standby 15 W tutto l'anno · 131,4 kWh, 39,42 € (0,30 €/kWh ipotetico) · calcolato
+- 2026-12-06 · Thread deduzione vs detrazione · 1.000 € → 230 € (23%) vs 190 € (19%) · art. 11 TUIR + calcolato
+- 2026-12-06 · Domanda ai lettori: spese in coppia, metà o in proporzione · nessun dato
+- 2026-12-06 · Complotto del giorno: il fisco vede ogni spesa dal conto · IN PARTE VERA, comunicati saldo, giacenza media, totali annui accrediti/addebiti · Agenzia Entrate provv. 28/05/2015, DL 201/2011 art. 11

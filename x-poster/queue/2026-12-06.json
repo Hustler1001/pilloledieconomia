@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-06-slot01-pil-iii-trim-rivisto",
+  "when": "2026-12-06T09:00:00+01:00",
+  "text": "Il PIL italiano del terzo trimestre è stato ritoccato al rialzo: +0,1% sul trimestre precedente e +0,9% sull'anno (la stima di ottobre era 0,0%). Gli investimenti fissi scendono dello 0,7%, le esportazioni dello 0,8%.\nFonte: Istat, 1/12/2026",
+  "images": [
+   "img/2026-12-06-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-06-slot02-standby-elettrodomestici",
+  "when": "2026-12-06T13:00:00+01:00",
+  "text": "Quel led rosso sempre acceso. Un apparecchio in standby da 15 W, 24 ore su 24, in un anno consuma 131,4 kWh. A 0,30 € per kWh sono 39,42 € buttati, senza accenderlo mai.\nEsempio calcolato con prezzo ipotetico: guarda il tuo in bolletta.",
+  "images": [
+   "img/2026-12-06-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-06-slot03-thread-deduzione-detrazione",
+  "when": "2026-12-06T17:00:00+01:00",
+  "text": "Deduzione e detrazione sembrano parenti, ma agiscono in punti diversi. Esempio con 1.000 € di spesa e reddito entro 28.000 € (aliquota IRPEF 23%): dedotta vale 230 €, detratta al 19% vale 190 €. Cinque post per capirla.\nInformazione generale, non consulenza",
+  "images": [
+   "img/2026-12-06-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "La deduzione si toglie dal reddito PRIMA di calcolare l'imposta. Dedurre 1.000 € significa pagare l'IRPEF su 1.000 € in meno: con aliquota 23% sono 230 € di imposta in meno.",
+    "images": []
+   },
+   {
+    "text": "La detrazione si toglie dall'imposta GIÀ calcolata. Se la percentuale è il 19%, su 1.000 € di spesa sono 190 € in meno da pagare, qualunque sia il tuo reddito.",
+    "images": []
+   },
+   {
+    "text": "Quindi la deduzione vale di più a chi ha un'aliquota più alta; la detrazione ha una percentuale fissa. Ogni voce ha limiti e condizioni: conta quella prevista dalla norma per quella spesa.\nFonte: art. 11 TUIR, Agenzia delle Entrate",
+    "images": []
+   },
+   {
+    "text": "Domanda: quale voce della dichiarazione dei redditi ti sembra più difficile da capire? Scrivila nelle risposte: se ne escono tante, le spieghiamo con un numero.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-slot04-domanda-spese-coppia",
+  "when": "2026-12-06T20:00:00+01:00",
+  "text": "Vivi in coppia o con altre persone: le spese comuni le dividete a metà, in proporzione a quanto guadagnate, o ognuno paga quello che capita? Dimmi come fate e se funziona.",
+  "images": []
+ },
+ {
+  "id": "2026-12-06-slot05-complotto-fisco-vede-spese",
+  "when": "2026-12-06T22:00:00+01:00",
+  "text": "VERO O FALSO? \"Il fisco vede ogni tua spesa dal conto.\"\nIN PARTE VERA: le banche comunicano saldo, giacenza media e totali annui di accrediti e addebiti, non le singole spese. Capisci perché circola, ma i dati dicono altro.\nFonte: Agenzia delle Entrate",
+  "images": [
+   "img/2026-12-06-slot05.png"
+  ]
+ }
+]
