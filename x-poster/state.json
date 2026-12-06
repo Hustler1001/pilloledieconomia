@@ -831,9 +831,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-05-slot05-complotto-contante-in-casa": {
+   "ids": [
+    "2129393251597652005"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-05": 4
+  "2026-12-06": 1
  }
 }
