@@ -845,9 +845,24 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-06-slot02-standby-elettrodomestici": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-06-slot03-thread-deduzione-detrazione": {
+   "ids": [
+    "2129648242195317163",
+    "2129648252353949841",
+    "2129648262219010134",
+    "2129648271979172243",
+    "2129648281768591711"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-06": 2
+  "2026-12-06": 3
  }
 }
