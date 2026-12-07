@@ -881,9 +881,31 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-07-slot02-saldo-imu": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-07-slot03-thread-valore-volume": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-07-slot04-domanda-prezzo-al-chilo": {
+   "ids": [
+    "2130072221234204711"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-07-slot05-complotto-tfr-azienda-fallita": {
+   "ids": [
+    "2130072233229902298"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-07": 3
+  "2026-12-07": 5
  }
 }
