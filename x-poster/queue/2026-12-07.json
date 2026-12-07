@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-07-slot01-lavoro-ottobre",
+  "when": "2026-12-07T09:00:00+01:00",
+  "text": "Ottobre 2026: gli occupati sono 24 milioni 314 mila (+14 mila sul mese, +152 mila sull'anno). Ma il tasso di disoccupazione sale al 6,5% e quello dei 15-24enni al 21,8%.\nFonte: Istat, 2/12/2026 (dati provvisori)",
+  "images": [
+   "img/2026-12-07-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-07-slot02-saldo-imu",
+  "when": "2026-12-07T13:00:00+01:00",
+  "text": "Il 16 dicembre scade il saldo IMU. Esempio: IMU di 840 € l'anno, acconto di giugno 420 € già pagato. Se le aliquote non cambiano, il saldo è 840 - 420 = 420 €.\nEsempio calcolato con cifre ipotetiche: controlla il tuo F24.",
+  "images": [
+   "img/2026-12-07-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-07-slot03-thread-valore-volume",
+  "when": "2026-12-07T17:00:00+01:00",
+  "text": "A ottobre le vendite al dettaglio sono salite dello 0,9% in valore e scese dell'1,6% in volume (sull'anno). Come si può spendere di più e comprare di meno? Quattro post per capirlo.\nFonte: Istat, 4/12/2026\nInformazione generale, non consulenza",
+  "images": [
+   "img/2026-12-07-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "Valore = quanti euro passano in cassa. Volume = quante cose compri davvero, misurate a prezzi costanti. Se i prezzi salgono, il valore può crescere anche mentre il carrello si svuota.",
+    "images": []
+   },
+   {
+    "text": "Esempio ipotetico: un anno compri 100 pezzi a 1 € = 100 €. L'anno dopo ne compri 98,4 (-1,6%) a 1,0254 € l'uno: paghi 100,9 € (+0,9%). Spendi un filo di più, porti a casa meno.",
+    "images": []
+   },
+   {
+    "text": "La differenza la fanno i prezzi: 1,009 diviso 0,984 fa circa +2,5%. È un mio calcolo di ordine di grandezza, non un dato Istat.",
+    "images": []
+   },
+   {
+    "text": "Nel dettaglio Istat: online +4,1% in valore e +0,8% in volume, unico canale che cresce anche in volume. Tu a parità di spesa senti il carrello più leggero?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-slot04-domanda-prezzo-al-chilo",
+  "when": "2026-12-07T20:00:00+01:00",
+  "text": "Domanda semplice: al supermercato guardi il prezzo sulla confezione o quello al chilo/litro scritto in piccolo sul cartellino? Rispondi: A) confezione, B) al chilo, C) dipende dal prodotto.",
+  "images": []
+ },
+ {
+  "id": "2026-12-07-slot05-complotto-tfr-azienda-fallita",
+  "when": "2026-12-07T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? \"Se l'azienda fallisce, il TFR è perso.\"\nMANCA IL CONTESTO. Esiste il Fondo di garanzia INPS: paga il TFR e le ultime 3 mensilità se il datore è insolvente, con condizioni e limiti. Lo finanzia lo 0,20% dei datori.\nFonte: INPS circ. 70/2023",
+  "images": [
+   "img/2026-12-07-slot05.png"
+  ]
+ }
+]

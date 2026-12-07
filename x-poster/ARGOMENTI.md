@@ -134,3 +134,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-06 · Thread deduzione vs detrazione · 1.000 € → 230 € (23%) vs 190 € (19%) · art. 11 TUIR + calcolato
 - 2026-12-06 · Domanda ai lettori: spese in coppia, metà o in proporzione · nessun dato
 - 2026-12-06 · Complotto del giorno: il fisco vede ogni spesa dal conto · IN PARTE VERA, comunicati saldo, giacenza media, totali annui accrediti/addebiti · Agenzia Entrate provv. 28/05/2015, DL 201/2011 art. 11
+- 2026-12-07 · Mercato del lavoro ottobre 2026 · disoccupazione 6,5%, occupati 24.314 mila (+14 mila), giovani 21,8% · Istat (2/12/2026)
+- 2026-12-07 · Saldo IMU 16 dicembre · 840 - 420 = 420 € · calcolato, ipotetico
+- 2026-12-07 · Thread valore vs volume commercio · +0,9% valore, -1,6% volume, prezzi impliciti ~+2,5%, online +4,1%/+0,8% · Istat (4/12/2026) + calcolato
+- 2026-12-07 · Domanda ai lettori: prezzo confezione o al chilo · nessun dato
+- 2026-12-07 · Complotto del giorno: se l'azienda fallisce il TFR è perso · MANCA IL CONTESTO, Fondo INPS TFR + ultime 3 mensilità, contributo 0,20% · INPS circ. 70/2023, L. 297/1982 art. 2
