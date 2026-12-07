@@ -874,9 +874,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-07-slot01-lavoro-ottobre": {
+   "ids": [
+    "2129864834283942354"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-07": 2
+  "2026-12-07": 3
  }
 }
