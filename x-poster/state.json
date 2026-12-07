@@ -860,9 +860,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-06-slot04-domanda-spese-coppia": {
+   "ids": [
+    "2129738555165433927"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-06-slot05-complotto-fisco-vede-spese": {
+   "ids": [
+    "2129738566162928042"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-06": 3
+  "2026-12-07": 2
  }
 }
