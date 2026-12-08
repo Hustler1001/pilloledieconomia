@@ -903,9 +903,31 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-08-slot01-servizi-prezzi": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-08-slot02-ravvedimento": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-08-slot03-mito-pos": {
+   "ids": [
+    "2130395948404867522"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-08-slot04-domanda-gennaio": {
+   "ids": [
+    "2130395958043447411"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-07": 5
+  "2026-12-08": 2
  }
 }
