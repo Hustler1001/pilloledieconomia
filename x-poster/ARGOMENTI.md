@@ -139,3 +139,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-07 · Thread valore vs volume commercio · +0,9% valore, -1,6% volume, prezzi impliciti ~+2,5%, online +4,1%/+0,8% · Istat (4/12/2026) + calcolato
 - 2026-12-07 · Domanda ai lettori: prezzo confezione o al chilo · nessun dato
 - 2026-12-07 · Complotto del giorno: se l'azienda fallisce il TFR è perso · MANCA IL CONTESTO, Fondo INPS TFR + ultime 3 mensilità, contributo 0,20% · INPS circ. 70/2023, L. 297/1982 art. 2
+- 2026-12-08 · Prezzi dei servizi alle imprese III trim. 2026 · +5,0% annuo (da +4,3%), trasporto e magazzinaggio +10,5% · Istat (1/12/2026)
+- 2026-12-08 · F24 1.000 € in ritardo di 10 giorni con ravvedimento · sanzione 8,33 €, interessi 0,44 €, totale 1.008,77 € · D.Lgs. 173/2024, 472/1997 + calcolato
+- 2026-12-08 · Mito carta rifiutata sotto i 5 € · FALSO, sanzione 30 € + 4% (3 € → 30,12 €) · DL 179/2012 art. 15
+- 2026-12-08 · Domanda ai lettori: spese delle feste e conto di gennaio · nessun dato
+- 2026-12-08 · Complotto del giorno: col pieno paghi ancora la guerra d'Etiopia · FALSA, accisa unica D.Lgs. 504/1995 · Pagella Politica

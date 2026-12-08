@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-08-slot01-servizi-prezzi",
+  "when": "2026-12-08T09:00:00+01:00",
+  "text": "Anche i servizi tra imprese rincarano: +5,0% nel terzo trimestre 2026 sull'anno (era +4,3%). Trasporto e magazzinaggio: +10,5%.\nNon è il tuo scontrino, ma è un costo che le imprese possono girare a valle.\nFonte: Istat, 1/12/2026",
+  "images": [
+   "img/2026-12-08-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-08-slot02-ravvedimento",
+  "when": "2026-12-08T13:00:00+01:00",
+  "text": "F24 da 1.000 € pagato con 10 giorni di ritardo, regolarizzando subito: sanzione 8,33 € + interessi 0,44 € = 1.008,77 € in tutto.\nEsempio calcolato (ravvedimento operoso, interesse legale 1,6%). Il 16 dicembre ci sono scadenze: segnale.",
+  "images": [
+   "img/2026-12-08-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-08-slot03-mito-pos",
+  "when": "2026-12-08T17:00:00+01:00",
+  "text": "\"Sotto i 5 euro niente carta.\" Mito. L'obbligo di accettare pagamenti elettronici vale per qualsiasi importo (salvo impossibilità tecnica). Sanzione per il rifiuto: 30 € più il 4% della transazione. Su un caffè e brioche da 3 €: 30,12 €.\nFonte: DL 179/2012, art. 15",
+  "images": [
+   "img/2026-12-08-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-08-slot04-domanda-gennaio",
+  "when": "2026-12-08T20:00:00+01:00",
+  "text": "8 dicembre, si accendono le luci. Poi arriva gennaio con il conto.\nTu come fai? A) metto da parte prima delle feste B) taglio le spese a gennaio C) guardo il saldo e spero",
+  "images": []
+ },
+ {
+  "id": "2026-12-08-slot05-complotto-accise-etiopia",
+  "when": "2026-12-08T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? \"Col pieno paghi ancora la guerra d'Etiopia.\"\nFALSA. Dal 1995 c'è un'accisa unica per prodotto (D.Lgs. 504/1995), senza quote per singole guerre o disastri: va nel bilancio dello Stato. Resta cara, ma per altri motivi.",
+  "images": [
+   "img/2026-12-08-slot05.png"
+  ]
+ }
+]
