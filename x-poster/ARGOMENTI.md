@@ -144,3 +144,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-08 · Mito carta rifiutata sotto i 5 € · FALSO, sanzione 30 € + 4% (3 € → 30,12 €) · DL 179/2012 art. 15
 - 2026-12-08 · Domanda ai lettori: spese delle feste e conto di gennaio · nessun dato
 - 2026-12-08 · Complotto del giorno: col pieno paghi ancora la guerra d'Etiopia · FALSA, accisa unica D.Lgs. 504/1995 · Pagella Politica
+- 2026-12-09 · Inflazione novembre 2026 provvisoria · +5,5%, energetici +32,4%, carrello +2,6%, fondo +1,8% · Istat (30/11/2026)
+- 2026-12-09 · Bolletta 100 € con energia +32,4% · 132,40 €, +388,80 €/anno · calcolato, ipotetico
+- 2026-12-09 · Thread tre numeri dell'inflazione · 5,5 / 2,6 / 1,8, alta frequenza +5,3%, 500 € → 513 € (+156 €/anno) · Istat + calcolato
+- 2026-12-09 · Domanda ai lettori: quale voce di spesa sorprende · nessun dato
+- 2026-12-09 · Complotto del giorno: se la banca fallisce perdi tutto · MANCA IL CONTESTO, garanzia fino a 100.000 € per depositante · BCE

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2026-12-09-slot01-inflazione-novembre",
+  "when": "2026-12-09T09:00:00+01:00",
+  "text": "Inflazione di novembre (dati provvisori): +5,5% sull'anno, come a ottobre. Gli energetici salgono a +32,4%, il carrello della spesa a +2,6% (da +2,3%).\nFonte: Istat, 30/11/2026",
+  "images": [
+   "img/2026-12-09-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-09-slot02-bolletta-energia",
+  "when": "2026-12-09T13:00:00+01:00",
+  "text": "Se una bolletta da 100 € al mese seguisse gli energetici a +32,4%, diventerebbe 132,40 €: +32,40 € al mese, +388,80 € in un anno.\nEsempio calcolato, ipotetico: la tua bolletta dipende dal contratto.",
+  "images": [
+   "img/2026-12-09-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-09-slot03-thread-tre-numeri",
+  "when": "2026-12-09T17:00:00+01:00",
+  "text": "Inflazione a novembre: non è un numero solo. Ne servono tre per capire cosa succede nel portafoglio. Thread breve, dati Istat 30/11/2026.",
+  "images": [
+   "img/2026-12-09-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "1) Generale: +5,5% sull'anno. È la media di tutto, energia compresa. Sembra enorme, ma dentro ci sono voci che si muovono in modo molto diverso.",
+    "images": []
+   },
+   {
+    "text": "2) Energetici: +32,4%. È la voce che tira su la media. Chi ha bollette pesanti la sente molto più di chi ne ha poche.",
+    "images": []
+   },
+   {
+    "text": "3) Carrello della spesa: +2,6%. Alimentari, cura casa e persona. Ma i prodotti che compri più spesso, come pane e latte, sono a +5,3%: la percezione al banco può essere più alta.",
+    "images": []
+   },
+   {
+    "text": "4) Fondo (senza energetici e freschi): +1,8%. Mostra la tendenza di lungo periodo. Se resta bassa, il picco generale dipende soprattutto dall'energia.\nEsempio: 500 € di spesa con carrello +2,6% = 513 €, +156 € in 12 mesi (ipotetico).",
+    "images": []
+   },
+   {
+    "text": "Quale dei tre senti di più nel tuo mese: bolletta, spesa o altro?\nInformazione generale, non consulenza.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-slot04-domanda-voce-pesa",
+  "when": "2026-12-09T20:00:00+01:00",
+  "text": "A fine mese, quale voce ti sorprende di più?\nA) bollette B) spesa al supermercato C) rata o affitto D) tutte, e controllo il saldo con un po' di ansia",
+  "images": []
+ },
+ {
+  "id": "2026-12-09-slot05-complotto-banca-fallisce",
+  "when": "2026-12-09T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. \"Se la banca fallisce perdi tutto.\"\nMANCA IL CONTESTO. Fa paura, si capisce, ma i depositi sono garantiti fino a 100.000 € per depositante. Con 120.000 € in una banca, 20.000 € restano fuori; 60.000 € in ciascuna di due banche rientrano.\nFonte: BCE",
+  "images": [
+   "img/2026-12-09-slot05.png"
+  ]
+ }
+]
