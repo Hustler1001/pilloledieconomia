@@ -929,9 +929,29 @@
   "2026-12-08-slot05-complotto-accise-etiopia": {
    "failed": "troppo in ritardo, saltato",
    "ids": []
+  },
+  "2026-12-09-slot01-inflazione-novembre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-09-slot02-bolletta-energia": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-09-slot03-thread-tre-numeri": {
+   "ids": [
+    "2130735750459101530",
+    "2130735760571502902",
+    "2130735771313144083",
+    "2130735781220069781",
+    "2130735791038968049",
+    "2130735800857854004"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-09": 0
+  "2026-12-09": 1
  }
 }
