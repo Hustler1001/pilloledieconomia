@@ -925,9 +925,13 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-08-slot05-complotto-accise-etiopia": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-08": 2
+  "2026-12-09": 0
  }
 }
