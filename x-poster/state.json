@@ -949,9 +949,17 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-09-slot04-domanda-voce-pesa": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-09-slot05-complotto-banca-fallisce": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-09": 1
+  "2026-12-10": 0
  }
 }
