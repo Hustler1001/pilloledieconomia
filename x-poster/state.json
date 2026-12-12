@@ -957,9 +957,16 @@
   "2026-12-09-slot05-complotto-banca-fallisce": {
    "failed": "troppo in ritardo, saltato",
    "ids": []
+  },
+  "2026-12-12-slot01-prezzi-produzione-ottobre": {
+   "ids": [
+    "2131671564684816893"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-10": 0
+  "2026-12-12": 1
  }
 }
