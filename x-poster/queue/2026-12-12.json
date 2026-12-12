@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-12-slot01-prezzi-produzione-ottobre",
+  "when": "2026-12-12T09:00:00+01:00",
+  "text": "Prezzi alla produzione dell'industria, ottobre: +16,0% sull'anno. Sul mercato interno +20,6%; senza energia +3,8%. L'energia (elettricità e gas) segna +47,9%.\nFonte: Istat, 30/11/2026",
+  "images": [
+   "img/2026-12-12-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-12-slot02-mille-euro-inflazione",
+  "when": "2026-12-12T13:00:00+01:00",
+  "text": "1.000 € fermi con inflazione al 5,5% valgono 947,87 € dopo un anno (-52,13 €) e 851,61 € dopo tre. Esempio calcolato e ipotetico: l'inflazione non resta costante. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-12-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-12-slot03-mito-scadenza-sabato",
+  "when": "2026-12-12T17:00:00+01:00",
+  "text": "Mito: \"se la scadenza fiscale cade di sabato devo pagare il venerdì prima\". Falso: versamenti e adempimenti che scadono di sabato o festivo slittano al primo giorno lavorativo successivo.\nFonte: DL 70/2011, art. 7",
+  "images": [
+   "img/2026-12-12-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-12-slot04-domanda-abbonamenti",
+  "when": "2026-12-12T20:00:00+01:00",
+  "text": "Domanda del sabato sera: sai dire a memoria quanti abbonamenti hai attivi (streaming, palestra, app) e quanto paghi in totale al mese? Rispondi: A) sì, preciso B) più o meno C) meglio non controllare",
+  "images": []
+ },
+ {
+  "id": "2026-12-12-slot05-complotto-stipendi-fermi",
+  "when": "2026-12-12T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Si dice: \"gli stipendi sono fermi, tanto non crescono mai\". Verdetto: MANCA IL CONTESTO. Contrattuali +2,5% (set.) contro inflazione +5,5% (nov.): -2,84% reale. Fonte: Istat",
+  "images": [
+   "img/2026-12-12-slot05.png"
+  ]
+ }
+]

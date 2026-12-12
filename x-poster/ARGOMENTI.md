@@ -149,3 +149,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-09 · Thread tre numeri dell'inflazione · 5,5 / 2,6 / 1,8, alta frequenza +5,3%, 500 € → 513 € (+156 €/anno) · Istat + calcolato
 - 2026-12-09 · Domanda ai lettori: quale voce di spesa sorprende · nessun dato
 - 2026-12-09 · Complotto del giorno: se la banca fallisce perdi tutto · MANCA IL CONTESTO, garanzia fino a 100.000 € per depositante · BCE
+- 2026-12-12 · Prezzi alla produzione ottobre 2026 · +16,0% annuo, interno +20,6%, senza energia +3,8%, energia +47,9% · Istat (30/11/2026)
+- 2026-12-12 · 1.000 € fermi con inflazione 5,5% · 947,87 € dopo 1 anno, 851,61 € dopo 3 · calcolato, ipotetico
+- 2026-12-12 · Mito scadenza di sabato si paga il venerdì · FALSO, slitta al primo giorno lavorativo · DL 70/2011 art. 7 c. 1 lett. h
+- 2026-12-12 · Domanda ai lettori: abbonamenti attivi e costo totale · nessun dato
+- 2026-12-12 · Complotto del giorno: gli stipendi sono fermi · MANCA IL CONTESTO, contrattuali +2,5% vs inflazione +5,5% = -2,84% reale · Istat
