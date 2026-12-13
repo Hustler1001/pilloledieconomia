@@ -986,9 +986,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-13-slot01-produzione-industriale-ottobre": {
+   "ids": [
+    "2132112047953305993"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-13-slot02-mutuo-quarto-di-punto": {
+   "ids": [
+    "2132112059122721074"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-13": 2
+  "2026-12-13": 4
  }
 }
