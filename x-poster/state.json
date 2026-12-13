@@ -964,9 +964,31 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-12-slot02-mille-euro-inflazione": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-12-slot03-mito-scadenza-sabato": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-12-slot04-domanda-abbonamenti": {
+   "ids": [
+    "2131911795229216889"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-12-slot05-complotto-stipendi-fermi": {
+   "ids": [
+    "2131911805845045604"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-12": 1
+  "2026-12-13": 2
  }
 }
