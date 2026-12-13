@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-13-slot01-produzione-industriale-ottobre",
+  "when": "2026-12-13T09:00:00+01:00",
+  "text": "Produzione industriale, ottobre: +0,2% su settembre e +1,2% sull'anno. A settembre il mese era stato +1,2%. Il trimestre agosto-ottobre resta però in calo.\nFonte: Istat, dicembre 2026",
+  "images": [
+   "img/2026-12-13-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-13-slot02-mutuo-quarto-di-punto",
+  "when": "2026-12-13T13:00:00+01:00",
+  "text": "Mutuo da 120.000 € in 20 anni: al 3,50% la rata è 695,95 €, al 3,75% è 711,47 € (+15,52 al mese). La BCE si riunisce il 16 e 17 dicembre. Esempio calcolato e ipotetico. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-13-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-13-slot03-thread-conto-deposito",
+  "when": "2026-12-13T17:00:00+01:00",
+  "text": "Conto deposito al 3% lordo su 10.000 € per un anno: sembrano 300 €, in tasca ne restano 222. Il 26% va allo Stato come ritenuta. Esempio calcolato e ipotetico, i tassi cambiano. Thread.",
+  "images": [
+   "img/2026-12-13-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "Il conto: 10.000 € x 3% = 300 € lordi. Ritenuta 26% = 78 €. Netto 222 €, cioè 2,22% sul capitale. La ritenuta la trattiene la banca per te.\nFonte: Agenzia delle Entrate, circolare 19/E del 2014",
+    "images": []
+   },
+   {
+    "text": "Gli interessi dei titoli di Stato italiani sono tassati al 12,5%, non al 26%: su 300 € lordi sarebbero 37,50 € di tasse. Sono prodotti diversi per durata e rischio: il confronto è solo fiscale, non un consiglio.",
+    "images": []
+   },
+   {
+    "text": "E l'inflazione? Con +5,5% (Istat, novembre) 10.222 € dopo un anno comprano come 9.689,10 € di oggi: -310,90 € sui 10.000 iniziali. Esempio ipotetico: l'inflazione cambia ogni mese.",
+    "images": []
+   },
+   {
+    "text": "Tre cose da guardare: tasso netto, durata dei vincoli, inflazione. Tu cosa controlli per primo quando scegli dove tenere i soldi? Informazione generale, non consulenza.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-slot04-domanda-pranzo-natale",
+  "when": "2026-12-13T20:00:00+01:00",
+  "text": "Domanda della domenica sera: a Natale chi ospita e paga il pranzo? A) sempre la stessa persona B) a turno C) ognuno porta qualcosa D) spesa divisa. Rispondi con la lettera.",
+  "images": []
+ },
+ {
+  "id": "2026-12-13-slot05-complotto-saldi",
+  "when": "2026-12-13T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Si dice: \"i saldi sono una truffa, prima alzano i prezzi\". MANCA IL CONTESTO. Lo sconto va calcolato sul prezzo più basso dei 30 giorni prima. Es.: 100 € per 29 giorni, 80 € un giorno, poi 70 €: sconto vero 12,5%, non 30%. Fonte: MIMIT",
+  "images": [
+   "img/2026-12-13-slot05.png"
+  ]
+ }
+]

@@ -154,3 +154,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-12 · Mito scadenza di sabato si paga il venerdì · FALSO, slitta al primo giorno lavorativo · DL 70/2011 art. 7 c. 1 lett. h
 - 2026-12-12 · Domanda ai lettori: abbonamenti attivi e costo totale · nessun dato
 - 2026-12-12 · Complotto del giorno: gli stipendi sono fermi · MANCA IL CONTESTO, contrattuali +2,5% vs inflazione +5,5% = -2,84% reale · Istat
+- 2026-12-13 · Produzione industriale ottobre 2026 · +0,2% m/m, +1,2% a/a, trimestre ago-ott in calo · Istat (dicembre 2026, data esatta non verificata)
+- 2026-12-13 · Mutuo 120.000 € 20 anni 3,50% vs 3,75% · rata 695,95 vs 711,47 € (+15,52) · calcolato, ipotetico; BCE 16-17/12
+- 2026-12-13 · Thread conto deposito 3% su 10.000 € · 300 lordi, ritenuta 78, netto 222; titoli di Stato 12,5% = 37,50; con inflazione 5,5% 9.689,10 € · AdE circ. 19/E 2014 + Istat + calcolato, ipotetico
+- 2026-12-13 · Domanda ai lettori: chi ospita e paga il pranzo di Natale · nessun dato
+- 2026-12-13 · Complotto del giorno: i saldi sono una truffa · MANCA IL CONTESTO, prezzo più basso dei 30 giorni prima, 100/80/70 = 12,5% · MIMIT, art. 17-bis Codice del consumo
