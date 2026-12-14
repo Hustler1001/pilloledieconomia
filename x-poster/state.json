@@ -1000,9 +1000,21 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-13-slot03-thread-conto-deposito": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-13-slot04-domanda-pranzo-natale": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-13-slot05-complotto-saldi": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-13": 4
+  "2026-12-14": 0
  }
 }
