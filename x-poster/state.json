@@ -1012,9 +1012,35 @@
   "2026-12-13-slot05-complotto-saldi": {
    "failed": "troppo in ritardo, saltato",
    "ids": []
+  },
+  "2026-12-14-slot01-extra-ue-ottobre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-14-slot02-tasso-zero-sconto": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-14-slot03-thread-16-17-dicembre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-14-slot04-oggetto-piu-vecchio": {
+   "ids": [
+    "2132600384053244196"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-14-slot05-complotto-eredita": {
+   "ids": [
+    "2132600394887069887"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-14": 0
+  "2026-12-14": 2
  }
 }
