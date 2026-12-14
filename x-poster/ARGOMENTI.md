@@ -159,3 +159,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-13 · Thread conto deposito 3% su 10.000 € · 300 lordi, ritenuta 78, netto 222; titoli di Stato 12,5% = 37,50; con inflazione 5,5% 9.689,10 € · AdE circ. 19/E 2014 + Istat + calcolato, ipotetico
 - 2026-12-13 · Domanda ai lettori: chi ospita e paga il pranzo di Natale · nessun dato
 - 2026-12-13 · Complotto del giorno: i saldi sono una truffa · MANCA IL CONTESTO, prezzo più basso dei 30 giorni prima, 100/80/70 = 12,5% · MIMIT, art. 17-bis Codice del consumo
+- 2026-12-14 · Commercio estero extra Ue ottobre 2026 · export +3,7%, import +16,5%, saldo energia -6.889 mln (-3.582), non energetico +9.226 · Istat
+- 2026-12-14 · Tasso zero 10x100 € vs 950 € subito · ~11,3% annuo implicito · calcolato, ipotetico
+- 2026-12-14 · Thread date 16-17 dicembre · Istat inflazione novembre (stima +5,5%), BCE 2,50/2,65/2,90% invariati 29/10, saldo IMU · Istat + BCE
+- 2026-12-14 · Domanda ai lettori: oggetto più vecchio ancora in uso · nessun dato
+- 2026-12-14 · Complotto del giorno: lo Stato prende metà dell'eredità · FALSA, 4% oltre 1.000.000 € a testa, 1.500.000 € → 20.000 € (1,33%) · art. 7 D.Lgs. 346/1990

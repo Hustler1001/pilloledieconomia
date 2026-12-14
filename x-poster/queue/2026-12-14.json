@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2026-12-14-slot01-extra-ue-ottobre",
+  "when": "2026-12-14T09:00:00+01:00",
+  "text": "Commercio estero extra Ue, ottobre 2026: export +3,7% su un anno, import +16,5%. Il saldo energetico è -6.889 milioni di euro (un anno prima -3.582). Senza energia il saldo resta positivo: +9.226 milioni.\nFonte: Istat",
+  "images": [
+   "img/2026-12-14-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-14-slot02-tasso-zero-sconto",
+  "when": "2026-12-14T13:00:00+01:00",
+  "text": "Un divano da 1.000 €: 10 rate da 100 € a tasso zero, oppure 950 € subito con il 5% di sconto. Le rate valgono come un prestito a circa l'11,3% annuo. Esempio calcolato e ipotetico, valuta tu l'alternativa. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-14-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-14-slot03-thread-16-17-dicembre",
+  "when": "2026-12-14T17:00:00+01:00",
+  "text": "Mercoledì 16 e giovedì 17 dicembre: l'Istat aggiorna l'inflazione di novembre, la BCE decide sui tassi. Cosa guardare in quattro punti. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-14-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "Mercoledì 16, Istat: dato definitivo dei prezzi di novembre. La stima era +5,5% annuo, energetici +32,4%, inflazione di fondo +1,8%. A ottobre la stima era +5,4% e il dato definitivo +5,5%: le correzioni possono esserci.\nFonte: Istat",
+    "images": []
+   },
+   {
+    "text": "Giovedì 17, BCE: i tassi erano invariati dopo la riunione del 29 ottobre. Depositi 2,50%, rifinanziamento principale 2,65%, marginale 2,90%. Sono tassi tra banca centrale e banche, ma influenzano mutui variabili e conti deposito.\nFonte: BCE",
+    "images": []
+   },
+   {
+    "text": "Mercoledì 16 scade anche il saldo IMU. Tre appuntamenti in due giorni, nessuno cambia il tuo conto in modo automatico: servono per capire dove vanno prezzi e tassi. Quale dei tre ti tocca di più nel portafoglio?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-slot04-oggetto-piu-vecchio",
+  "when": "2026-12-14T20:00:00+01:00",
+  "text": "Domanda curiosa: qual è l'oggetto più vecchio che usi ancora ogni giorno (elettrodomestico, giacca, bici, telefono)? Quanti anni ha, e secondo te ti ha fatto risparmiare?",
+  "images": []
+ },
+ {
+  "id": "2026-12-14-slot05-complotto-eredita",
+  "when": "2026-12-14T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? «Alla morte lo Stato prende metà dell'eredità». FALSA. Coniuge e figli: 4% solo sul valore oltre 1.000.000 € a testa. Su 1.500.000 €: 20.000 €, l'1,33%. Fonte: art. 7 D.Lgs. 346/1990. Esempio calcolato.",
+  "images": [
+   "img/2026-12-14-slot05.png"
+  ]
+ }
+]
