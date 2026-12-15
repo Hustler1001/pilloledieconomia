@@ -1038,9 +1038,27 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-15-slot01-credito-ottobre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-15-slot02-prestito-3000": {
+   "ids": [
+    "2132869546063036515"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-15-slot03-mito-bonifico-istantaneo": {
+   "ids": [
+    "2132869557316456616"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-14": 2
+  "2026-12-15": 2
  }
 }
