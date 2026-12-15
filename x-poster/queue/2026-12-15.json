@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-15-slot01-credito-ottobre",
+  "when": "2026-12-15T09:00:00+01:00",
+  "text": "Banca d'Italia, ottobre 2026: il TAEG medio dei nuovi mutui casa è 4,16%, quello del credito al consumo 10,84%. Prestiti alle famiglie +3,0% su un anno, alle imprese +4,9% (da +4,4%).\nFonte: Banca d'Italia",
+  "images": [
+   "img/2026-12-15-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-15-slot02-prestito-3000",
+  "when": "2026-12-15T13:00:00+01:00",
+  "text": "Prestito da 3.000 € in 24 mesi al 10,84% annuo: rata 139,60 €, totale 3.350,42 €, interessi 350,42 € (11,68% in più). Esempio calcolato e ipotetico. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-15-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-15-slot03-mito-bonifico-istantaneo",
+  "when": "2026-12-15T17:00:00+01:00",
+  "text": "Mito: «il bonifico istantaneo costa di più». Falso: per i bonifici in euro la banca non può chiedere per l'istantaneo più di quanto chiede per l'ordinario (Reg. UE 2024/886). Prima di inviarlo, controlla IBAN e nome.\nFonte: Banca d'Italia",
+  "images": [
+   "img/2026-12-15-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-15-slot04-rate-rata-o-totale",
+  "when": "2026-12-15T20:00:00+01:00",
+  "text": "Quando compri a rate (telefono, divano, elettrodomestico) guardi la rata mensile o il totale che pagherai alla fine? E ti è mai capitato di pentirti di una rata \"piccola\"?",
+  "images": []
+ },
+ {
+  "id": "2026-12-15-slot05-complotto-iva",
+  "when": "2026-12-15T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? «L'Italia ha l'IVA più alta d'Europa». Capisci perché circola, ma FALSA: aliquota ordinaria Italia 22%, Ungheria 27%, Finlandia 25,5%, Croazia, Danimarca e Svezia 25%.\nFonte: Tax Foundation su dati Ue, gen. 2026",
+  "images": [
+   "img/2026-12-15-slot05.png"
+  ]
+ }
+]

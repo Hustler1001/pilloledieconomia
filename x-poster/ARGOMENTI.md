@@ -164,3 +164,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-14 · Thread date 16-17 dicembre · Istat inflazione novembre (stima +5,5%), BCE 2,50/2,65/2,90% invariati 29/10, saldo IMU · Istat + BCE
 - 2026-12-14 · Domanda ai lettori: oggetto più vecchio ancora in uso · nessun dato
 - 2026-12-14 · Complotto del giorno: lo Stato prende metà dell'eredità · FALSA, 4% oltre 1.000.000 € a testa, 1.500.000 € → 20.000 € (1,33%) · art. 7 D.Lgs. 346/1990
+- 2026-12-15 · Banche e moneta ottobre 2026 · TAEG mutui 4,16%, credito al consumo 10,84%, famiglie +3,0%, imprese +4,9% · Banca d'Italia (10/12/2026)
+- 2026-12-15 · Prestito 3.000 € 24 mesi al 10,84% · rata 139,60 €, totale 3.350,42 €, interessi 350,42 € (11,68%) · calcolato, ipotetico
+- 2026-12-15 · Mito bonifico istantaneo costa di più · FALSO, prezzo non superiore all'ordinario · Reg. UE 2024/886, Banca d'Italia
+- 2026-12-15 · Domanda ai lettori: rate, rata mensile o totale · nessun dato
+- 2026-12-15 · Complotto del giorno: IVA più alta d'Europa · FALSA, Italia 22%, Ungheria 27%, Finlandia 25,5% · Tax Foundation su dati Ue (gen. 2026)
