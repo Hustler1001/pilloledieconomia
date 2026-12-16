@@ -1064,9 +1064,28 @@
   "2026-12-15-slot05-complotto-iva": {
    "failed": "troppo in ritardo, saltato",
    "ids": []
+  },
+  "2026-12-16-slot01-lavoro-iii-trim": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-16-slot02-risparmio-100-al-mese": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-16-slot03-thread-aumento-netto": {
+   "ids": [
+    "2133267731147309489",
+    "2133267741226217919",
+    "2133267750919266655",
+    "2133267760541032864",
+    "2133267770322133251"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-16": 0
+  "2026-12-16": 1
  }
 }
