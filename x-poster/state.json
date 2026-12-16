@@ -1056,9 +1056,17 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-15-slot04-rate-rata-o-totale": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-15-slot05-complotto-iva": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-15": 2
+  "2026-12-16": 0
  }
 }
