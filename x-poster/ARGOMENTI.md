@@ -169,3 +169,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-15 · Mito bonifico istantaneo costa di più · FALSO, prezzo non superiore all'ordinario · Reg. UE 2024/886, Banca d'Italia
 - 2026-12-15 · Domanda ai lettori: rate, rata mensile o totale · nessun dato
 - 2026-12-15 · Complotto del giorno: IVA più alta d'Europa · FALSA, Italia 22%, Ungheria 27%, Finlandia 25,5% · Tax Foundation su dati Ue (gen. 2026)
+- 2026-12-16 · Mercato del lavoro III trim. 2026 · occupati 24.298 mila (-33 mila t/t, +218 mila a/a), tasso occupazione 63,0% · Istat (11/12/2026)
+- 2026-12-16 · 100 € al mese per 10 anni al 2% · 12.000 versati, 13.260 € circa, 1.260 € interessi · calcolato, ipotetico
+- 2026-12-16 · Thread aumento 100 € lordi · contributi 9,19% → 90,81, IRPEF 23% → 69,92 netti, 909 € su 13 mensilità; spesa 1.500 € +5,5% = 82,50 €, servono ~118 € lordi · art. 11 TUIR aliquote 2026 + Istat + calcolato
+- 2026-12-16 · Domanda ai lettori: salvadanaio o barattolo di monetine · nessun dato
+- 2026-12-16 · Complotto del giorno: debito più alto dell'Ue · FALSA, Grecia 140,8%, Italia 139,9%, eurozona 88,8% · Eurostat (21/10/2026)

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-16-slot01-lavoro-iii-trim",
+  "when": "2026-12-16T09:00:00+01:00",
+  "text": "Lavoro, III trimestre 2026: gli occupati sono 24.298.000, 33.000 in meno sul trimestre (-0,1%) ma 218.000 in più su un anno (+0,9%). Tasso di occupazione 15-64 anni: 63,0%.\nFonte: Istat (11/12/2026)",
+  "images": [
+   "img/2026-12-16-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-16-slot02-risparmio-100-al-mese",
+  "when": "2026-12-16T13:00:00+01:00",
+  "text": "Esempio calcolato: 100 € al mese per 10 anni sono 12.000 € versati. Con un rendimento ipotetico del 2% annuo, lordo e senza costi, diventano circa 13.260 €: 1.260 € di interessi. Si può anche perdere. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-16-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-16-slot03-thread-aumento-netto",
+  "when": "2026-12-16T17:00:00+01:00",
+  "text": "Ti hanno dato 100 € lordi di aumento? In busta ne arrivano meno. Quanti, in tre passaggi. Esempio semplificato, reddito sotto 28.000 €. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-16-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "1) Contributi a carico del lavoratore: circa 9,19% di 100 € = 9,19 €. Restano 90,81 €. La percentuale è indicativa e cambia con categoria e contratto.",
+    "images": []
+   },
+   {
+    "text": "2) IRPEF 2026: 23% fino a 28.000 € di reddito. 23% di 90,81 € = 20,89 €. Restano 69,92 € al mese, circa 909 € sulle 13 mensilità (1.300 € lordi). Addizionali e detrazioni non inclusi.",
+    "images": []
+   },
+   {
+    "text": "3) Contro i prezzi: se una spesa di 1.500 € al mese sale come l'inflazione di novembre (+5,5%, stima Istat), costa 82,50 € in più. I 69,92 € netti non bastano: servirebbero circa 118 € lordi.",
+    "images": []
+   },
+   {
+    "text": "Un aumento si giudica in netto e contro i prezzi, non solo in lordo. Ti è mai capitato un aumento che l'inflazione si è mangiata? Raccontalo qui sotto.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-slot04-salvadanaio",
+  "when": "2026-12-16T20:00:00+01:00",
+  "text": "Domanda curiosa: in casa hai ancora un salvadanaio o un barattolo di monetine? Quando l'hai svuotato l'ultima volta e cosa ci hai comprato?",
+  "images": []
+ },
+ {
+  "id": "2026-12-16-slot05-complotto-debito-piu-alto",
+  "when": "2026-12-16T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? «L'Italia ha il debito pubblico più alto dell'Ue». Capisci perché circola, ma FALSA, per poco: Grecia 140,8% del PIL, Italia 139,9%, eurozona 88,8% (II trim. 2026).\nFonte: Eurostat (21/10/2026)",
+  "images": [
+   "img/2026-12-16-slot05.png"
+  ]
+ }
+]
