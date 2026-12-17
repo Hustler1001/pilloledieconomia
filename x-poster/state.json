@@ -1083,9 +1083,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-16-slot04-salvadanaio": {
+   "ids": [
+    "2133359983739736067"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-16-slot05-complotto-debito-piu-alto": {
+   "ids": [
+    "2133359994913349642"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-16": 1
+  "2026-12-17": 2
  }
 }
