@@ -1118,9 +1118,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-19-slot04-primo-stipendio": {
+   "ids": [
+    "2134387531185598921"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-19": 3
+  "2026-12-19": 4
  }
 }
