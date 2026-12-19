@@ -1111,9 +1111,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-19-slot03-mito-bollo-auto-ferma": {
+   "ids": [
+    "2134343802240516107"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-19": 2
+  "2026-12-19": 3
  }
 }
