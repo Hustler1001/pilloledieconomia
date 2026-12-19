@@ -1125,9 +1125,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-19-slot05-complotto-imu-prima-casa": {
+   "ids": [
+    "2134431845198553349"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-19": 4
+  "2026-12-19": 5
  }
 }
