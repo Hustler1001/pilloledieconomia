@@ -1097,9 +1097,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-19-slot01-inflazione-novembre-definitiva": {
+   "ids": [
+    "2134275674282029440"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-19-slot02-sfida-52-settimane": {
+   "ids": [
+    "2134275685963137497"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-17": 2
+  "2026-12-19": 2
  }
 }
