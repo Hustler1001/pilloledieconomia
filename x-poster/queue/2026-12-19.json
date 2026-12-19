@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-19-slot01-inflazione-novembre-definitiva",
+  "when": "2026-12-19T09:00:00+01:00",
+  "text": "Inflazione di novembre 2026, dato definitivo: +5,4% su base annua (la stima era +5,5%). Carrello della spesa +2,2%, inflazione di fondo +1,7%, energetici regolamentati +62,8%.\nFonte: Istat (16/12/2026)",
+  "images": [
+   "img/2026-12-19-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-19-slot02-sfida-52-settimane",
+  "when": "2026-12-19T13:00:00+01:00",
+  "text": "Esempio calcolato: la sfida delle 52 settimane. Metti da parte 1 € la prima settimana, 2 € la seconda, fino a 52 € l'ultima. Totale: 1.378 €. Senza interessi e senza tener conto dell'inflazione. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-19-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-19-slot03-mito-bollo-auto-ferma",
+  "when": "2026-12-19T17:00:00+01:00",
+  "text": "MITO DA SFATARE: «L'auto sta ferma in garage, quindi il bollo non lo pago». FALSO: il bollo è una tassa sul possesso, non sull'uso. Lo paga chi risulta proprietario nei pubblici registri, anche se l'auto non circola.\nFonte: ACI",
+  "images": [
+   "img/2026-12-19-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-19-slot04-primo-stipendio",
+  "when": "2026-12-19T20:00:00+01:00",
+  "text": "Domanda curiosa: ti ricordi la prima cosa che hai comprato con i primi soldi guadagnati da te, tra paghetta, lavoretto o primo stipendio? La rifaresti?",
+  "images": []
+ },
+ {
+  "id": "2026-12-19-slot05-complotto-imu-prima-casa",
+  "when": "2026-12-19T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? «Sulla prima casa si paga l'IMU». Capisci perché circola, ma MANCA IL CONTESTO: l'abitazione principale è esente, tranne A/1, A/8, A/9 (aliquota base 0,5%, detrazione 200 €).\nFonte: L. 160/2019, art. 1",
+  "images": [
+   "img/2026-12-19-slot05.png"
+  ]
+ }
+]

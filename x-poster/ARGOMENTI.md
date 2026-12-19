@@ -174,3 +174,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-16 · Thread aumento 100 € lordi · contributi 9,19% → 90,81, IRPEF 23% → 69,92 netti, 909 € su 13 mensilità; spesa 1.500 € +5,5% = 82,50 €, servono ~118 € lordi · art. 11 TUIR aliquote 2026 + Istat + calcolato
 - 2026-12-16 · Domanda ai lettori: salvadanaio o barattolo di monetine · nessun dato
 - 2026-12-16 · Complotto del giorno: debito più alto dell'Ue · FALSA, Grecia 140,8%, Italia 139,9%, eurozona 88,8% · Eurostat (21/10/2026)
+- 2026-12-19 · Inflazione novembre 2026 definitiva · +5,4% (stima +5,5%), carrello +2,2%, fondo +1,7%, energetici regolamentati +62,8% · Istat (16/12/2026)
+- 2026-12-19 · Sfida delle 52 settimane · 1+2+...+52 = 1.378 € · calcolato, ipotetico
+- 2026-12-19 · Mito auto ferma in garage niente bollo · FALSO, tassa sul possesso non sull'uso · ACI
+- 2026-12-19 · Domanda ai lettori: prima cosa comprata coi primi soldi guadagnati · nessun dato
+- 2026-12-19 · Complotto del giorno: sulla prima casa si paga l'IMU · MANCA IL CONTESTO, esente tranne A/1 A/8 A/9 (0,5%, detrazione 200 €) · L. 160/2019 art. 1
