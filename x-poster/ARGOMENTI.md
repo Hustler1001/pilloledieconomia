@@ -179,3 +179,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-19 · Mito auto ferma in garage niente bollo · FALSO, tassa sul possesso non sull'uso · ACI
 - 2026-12-19 · Domanda ai lettori: prima cosa comprata coi primi soldi guadagnati · nessun dato
 - 2026-12-19 · Complotto del giorno: sulla prima casa si paga l'IMU · MANCA IL CONTESTO, esente tranne A/1 A/8 A/9 (0,5%, detrazione 200 €) · L. 160/2019 art. 1
+- 2026-12-20 · BCE alza i tassi 17/12/2026 · depositi 2,75%, rifinanziamento 2,90%, marginale 3,15%, in vigore dal 23/12 · BCE
+- 2026-12-20 · Luci di Natale 5 catene 40 W vs LED 5 W · 10,80 € vs 1,35 €, -9,45 € (0,30 €/kWh ipotetico) · calcolato
+- 2026-12-20 · Thread perché la BCE alza i tassi · obiettivo 2%, proiezioni 3,1% 2026-27, 2,3% 2028, 2,0% 2029 · BCE
+- 2026-12-20 · Domanda ai lettori: propositi sui soldi per il 2027 · nessun dato
+- 2026-12-20 · Complotto del giorno: nel mutuo all'inizio paghi quasi solo interessi · MANCA IL CONTESTO, 100.000 € 25 anni 4%: rata 527,84, interessi 333,33 la 1ª, 1,75 l'ultima · Banca d'Italia + calcolato

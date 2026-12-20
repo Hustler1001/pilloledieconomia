@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-20-slot01-bce-rialzo-tassi",
+  "when": "2026-12-20T09:00:00+01:00",
+  "text": "BCE, 17 dicembre: tassi alzati di 0,25 punti. Tasso sui depositi 2,75%, rifinanziamento principale 2,90%, rifinanziamento marginale 3,15%. In vigore dal 23 dicembre.\nFonte: BCE",
+  "images": [
+   "img/2026-12-20-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-20-slot02-luci-natale-led",
+  "when": "2026-12-20T13:00:00+01:00",
+  "text": "Esempio calcolato: 5 catene di luci da 40 W (200 W) accese 6 ore al giorno per 30 giorni usano 36 kWh: 10,80 €. Con LED da 5 W (25 W in tutto): 4,5 kWh, 1,35 €. Risparmio 9,45 €. Prezzo ipotetico 0,30 €/kWh. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-20-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-20-slot03-thread-bce-perche-alza",
+  "when": "2026-12-20T17:00:00+01:00",
+  "text": "Perché la BCE alza i tassi quando i prezzi corrono? Spieghiamolo in 5 punti, senza gergo. (1/5)",
+  "images": [
+   "img/2026-12-20-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "2/5 Idea di base: se il denaro costa di più, mutui e prestiti diventano più cari, famiglie e imprese spendono un po' meno e la spinta sui prezzi si attenua. Gli effetti non sono immediati.",
+    "images": []
+   },
+   {
+    "text": "3/5 Il comunicato BCE spiega che la mossa serve a contenere la trasmissione dei rincari energetici all'inflazione più ampia. Obiettivo: inflazione al 2% a medio termine.\nFonte: BCE (17/12/2026)",
+    "images": []
+   },
+   {
+    "text": "4/5 Proiezioni BCE sull'inflazione dell'area euro: 3,1% nel 2026 e nel 2027, 2,3% nel 2028, 2,0% nel 2029. Sono stime, non certezze, e possono cambiare.\nFonte: BCE",
+    "images": []
+   },
+   {
+    "text": "5/5 Chi lo sente? Con un mutuo a tasso variabile la rata può salire, con il fisso resta quella del contratto. Per i depositi dipende da ogni banca. E tu, fisso o variabile? Informazione generale, non consulenza.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-slot04-propositi-2027",
+  "when": "2026-12-20T20:00:00+01:00",
+  "text": "Domanda curiosa: per il 2027 hai già un proposito che riguarda i soldi, anche piccolo? Mettere da parte qualcosa, tagliare un abbonamento, tenere un budget? Dimmi il tuo.",
+  "images": []
+ },
+ {
+  "id": "2026-12-20-slot05-complotto-mutuo-interessi",
+  "when": "2026-12-20T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Vero o falso? «Nel mutuo all'inizio paghi quasi solo interessi». Capisci, ma MANCA IL CONTESTO: interessi sul debito residuo. Esempio calcolato (100.000 €, 25 anni, 4%): rata 527,84 €, interessi 333,33 € la 1ª, 1,75 € l'ultima.\nFonte: Banca d'Italia",
+  "images": [
+   "img/2026-12-20-slot05.png"
+  ]
+ }
+]
