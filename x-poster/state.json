@@ -1132,9 +1132,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-20-slot01-bce-rialzo-tassi": {
+   "ids": [
+    "2134569503623184474"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-19": 5
+  "2026-12-20": 1
  }
 }
