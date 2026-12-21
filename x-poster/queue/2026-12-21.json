@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-21-slot01-prezzi-case-iii-trim",
+  "when": "2026-12-21T09:00:00+01:00",
+  "text": "Prezzi delle case, III trimestre 2026: +0,6% sul trimestre precedente e +4,0% su un anno. Abitazioni nuove +5,1% annuo, esistenti +3,8%. Dati provvisori.\nFonte: Istat (17/12/2026)",
+  "images": [
+   "img/2026-12-21-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-21-slot02-costi-20-anni",
+  "when": "2026-12-21T13:00:00+01:00",
+  "text": "Esempio calcolato: 10.000 € per 20 anni con rendimento ipotetico del 4% l'anno diventano 21.911 €. Se i costi ne tolgono 1 punto (resta 3%): 18.061 €. Differenza 3.850 €. Non è una previsione: si può perdere. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-21-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-21-slot03-thread-imposte-casa",
+  "when": "2026-12-21T17:00:00+01:00",
+  "text": "Comprare casa: il prezzo non è l'unico costo. Le imposte dell'atto cambiano molto se è prima casa o no. Un esempio in 5 post, con i numeri dell'Agenzia delle Entrate. (1/5)",
+  "images": [
+   "img/2026-12-21-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "2/5 Acquisto da un privato, prima casa: imposta di registro 2% (minimo 1.000 €), più ipotecaria 50 € e catastale 50 €. Su una base imponibile ipotetica di 100.000 €: 2.000 + 100 = 2.100 €.",
+    "images": []
+   },
+   {
+    "text": "3/5 Stessa base di 100.000 € ma senza agevolazione prima casa: registro 9% (minimo 1.000 €), più 50 € e 50 €. Totale 9.100 €. Rispetto alla prima casa sono 7.000 € in più.",
+    "images": []
+   },
+   {
+    "text": "4/5 Il minimo pesa sulle basi basse: con base di 30.000 € il 2% farebbe 600 €, ma il minimo è 1.000 €. Totale 1.100 €. Gli importi finali possono ridursi con imposte già versate sul preliminare o credito d'imposta.",
+    "images": []
+   },
+   {
+    "text": "5/5 Esempi ipotetici su acquisto da privato: da un'impresa le regole sono diverse e restano notaio e mutuo. Fonte: Agenzia delle Entrate. Informazione generale, non consulenza. Quale spesa non avevi previsto?",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-slot04-domanda-spesa-fissa",
+  "when": "2026-12-21T20:00:00+01:00",
+  "text": "Domanda semplice: se domani potessi tagliare una sola spesa fissa di casa (luce, gas, internet, telefono, assicurazione), quale taglieresti per prima? E perché?",
+  "images": []
+ },
+ {
+  "id": "2026-12-21-slot05-complotto-pignoramento-stipendio",
+  "when": "2026-12-21T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO\nSi dice: «Col fisco ti pignorano tutto lo stipendio.»\nVERDETTO: FALSA.\nSi pignora solo una parte: 1/10 fino a 2.500 €, 1/7 da 2.500 a 5.000 €. Su 1.800 € il massimo è 180 €. Capisci perché circola, ma i dati dicono altro.\nFonte: art. 72-ter DPR 602/1973",
+  "images": [
+   "img/2026-12-21-slot05.png"
+  ]
+ }
+]

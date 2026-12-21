@@ -184,3 +184,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-20 · Thread perché la BCE alza i tassi · obiettivo 2%, proiezioni 3,1% 2026-27, 2,3% 2028, 2,0% 2029 · BCE
 - 2026-12-20 · Domanda ai lettori: propositi sui soldi per il 2027 · nessun dato
 - 2026-12-20 · Complotto del giorno: nel mutuo all'inizio paghi quasi solo interessi · MANCA IL CONTESTO, 100.000 € 25 anni 4%: rata 527,84, interessi 333,33 la 1ª, 1,75 l'ultima · Banca d'Italia + calcolato
+- 2026-12-21 · Prezzi abitazioni III trim. 2026 · +0,6% t/t, +4,0% a/a, nuove +5,1%, esistenti +3,8% · Istat (17/12/2026)
+- 2026-12-21 · Costi su 10.000 € per 20 anni · 21.911 € (4%) vs 18.061 € (3%), -3.850 € · calcolato, ipotetico
+- 2026-12-21 · Thread imposte acquisto casa · prima casa 2%, altrimenti 9%, minimo 1.000 €, +50 +50; base 100.000 € → 2.100 vs 9.100 · Agenzia Entrate guida acquisto casa + calcolato
+- 2026-12-21 · Domanda ai lettori: quale spesa fissa di casa tagliare · nessun dato
+- 2026-12-21 · Complotto del giorno: ti pignorano tutto lo stipendio · FALSA, 1/10 fino a 2.500 €, 1/7 fino a 5.000 €, 1.800 € → max 180 € · art. 72-ter DPR 602/1973
