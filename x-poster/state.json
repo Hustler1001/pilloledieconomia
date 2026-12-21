@@ -1193,9 +1193,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-21-slot04-domanda-spesa-fissa": {
+   "ids": [
+    "2135161050916094419"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-21-slot05-complotto-pignoramento-stipendio": {
+   "ids": [
+    "2135161061670334824"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-21": 2
+  "2026-12-21": 4
  }
 }
