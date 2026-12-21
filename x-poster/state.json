@@ -1171,9 +1171,31 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-21-slot01-prezzi-case-iii-trim": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-21-slot02-costi-20-anni": {
+   "ids": [
+    "2135069489331134739"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-21-slot03-thread-imposte-casa": {
+   "ids": [
+    "2135069500454420857",
+    "2135069510310986011",
+    "2135069519848857964",
+    "2135069529307009436",
+    "2135069538811322552"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-20": 5
+  "2026-12-21": 2
  }
 }
