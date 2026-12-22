@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-22-slot01-debito-ottobre",
+  "when": "2026-12-22T09:00:00+01:00",
+  "text": "Il debito pubblico italiano a ottobre 2026 è di 3.252,8 miliardi di euro: +41,2 miliardi rispetto a settembre. Il fabbisogno del mese è stato di 22,4 miliardi.\nFonte: Banca d'Italia (15/12/2026)",
+  "images": [
+   "img/2026-12-22-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-22-slot02-forno-natale",
+  "when": "2026-12-22T13:00:00+01:00",
+  "text": "Il forno per il pranzo di Natale: 2.000 W per 4 ore = 8 kWh. A 0,30 € al kWh (prezzo ipotetico) fanno 2,40 €. Con 1.500 W per 3 ore: 4,5 kWh e 1,35 €. Differenza: 1,05 €.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-22-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-22-slot03-mito-due-anni-inflazione",
+  "when": "2026-12-22T17:00:00+01:00",
+  "text": "Mito: due anni di inflazione al 5,4% fanno +10,8%. No: fanno +11,09%, perché il secondo anno si calcola sul prezzo già aumentato. 100 € di spesa diventano 111,09 €. Ipotesi: tasso fermo.\nEsempio calcolato. Fonte: Istat (16/12/2026)",
+  "images": [
+   "img/2026-12-22-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-22-slot04-regalo-utile",
+  "when": "2026-12-22T20:00:00+01:00",
+  "text": "Domanda di Natale: qual è il regalo più utile che hai mai ricevuto? Non il più bello, il più utile. Quello che usi ancora e che ti ha fatto risparmiare soldi o fatica. Racconta.",
+  "images": []
+ },
+ {
+  "id": "2026-12-22-slot05-complotto-bolletta-tasse",
+  "when": "2026-12-22T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Si dice: \"metà della bolletta della luce è tasse\". FALSA. Per ARERA (cliente vulnerabile tipo, da ottobre 2026) le imposte sono 4,18 su 43,43 c€/kWh = 9,6%. Capisci perché circola, ma i dati dicono altro.\nFonte: ARERA. Informazione generale",
+  "images": [
+   "img/2026-12-22-slot05.png"
+  ]
+ }
+]

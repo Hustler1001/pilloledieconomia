@@ -189,3 +189,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-21 · Thread imposte acquisto casa · prima casa 2%, altrimenti 9%, minimo 1.000 €, +50 +50; base 100.000 € → 2.100 vs 9.100 · Agenzia Entrate guida acquisto casa + calcolato
 - 2026-12-21 · Domanda ai lettori: quale spesa fissa di casa tagliare · nessun dato
 - 2026-12-21 · Complotto del giorno: ti pignorano tutto lo stipendio · FALSA, 1/10 fino a 2.500 €, 1/7 fino a 5.000 €, 1.800 € → max 180 € · art. 72-ter DPR 602/1973
+- 2026-12-22 · Debito pubblico ottobre 2026 · 3.252,8 mld, +41,2 su settembre, fabbisogno 22,4 mld · Banca d'Italia (15/12/2026)
+- 2026-12-22 · Forno pranzo di Natale · 2.000 W x 4 h = 8 kWh = 2,40 €; 1.500 W x 3 h = 1,35 € (0,30 €/kWh ipotetico) · calcolato
+- 2026-12-22 · Mito due anni di inflazione 5,4% = +10,8% · FALSO, +11,09%, in 5 anni +30,08% · Istat (16/12/2026) + calcolato, tasso fermo ipotetico
+- 2026-12-22 · Domanda ai lettori: regalo più utile mai ricevuto · nessun dato
+- 2026-12-22 · Complotto del giorno: metà della bolletta luce è tasse · FALSA, imposte 4,18 su 43,43 c€/kWh = 9,6% (cliente vulnerabile tipo, IV trim. 2026) · ARERA (29/9/2026)
