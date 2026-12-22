@@ -1218,9 +1218,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-22-slot03-mito-due-anni-inflazione": {
+   "ids": [
+    "2135473164180389925"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-22-slot04-regalo-utile": {
+   "ids": [
+    "2135473173986779517"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-22": 1
+  "2026-12-22": 3
  }
 }
