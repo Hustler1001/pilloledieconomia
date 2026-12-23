@@ -1239,9 +1239,20 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-23-slot01-commercio-estero-ottobre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-23-slot02-conto-canone": {
+   "ids": [
+    "2135743334106660992"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-23": 1
+  "2026-12-23": 2
  }
 }
