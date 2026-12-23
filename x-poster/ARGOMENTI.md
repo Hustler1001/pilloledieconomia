@@ -194,3 +194,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-22 · Mito due anni di inflazione 5,4% = +10,8% · FALSO, +11,09%, in 5 anni +30,08% · Istat (16/12/2026) + calcolato, tasso fermo ipotetico
 - 2026-12-22 · Domanda ai lettori: regalo più utile mai ricevuto · nessun dato
 - 2026-12-22 · Complotto del giorno: metà della bolletta luce è tasse · FALSA, imposte 4,18 su 43,43 c€/kWh = 9,6% (cliente vulnerabile tipo, IV trim. 2026) · ARERA (29/9/2026)
+- 2026-12-23 · Commercio estero ottobre 2026 · prezzi import +12,8%, import +8,3% valore e -10,1% volume, export +3,0%/-5,1%, saldo +913 mln (+3.714) · Istat (16/12/2026)
+- 2026-12-23 · Conto con canone 3,50 €/mese su 2.000 € · 42 € canone + 102,47 € inflazione = 144,47 € (7,2%) · calcolato, ipotetico
+- 2026-12-23 · Thread fondo di emergenza · 1.500 €/mese: 4.500-9.000 €, 150 €/mese = 30-60 mesi, +5,4% → 4.743/9.486 € · regola empirica + Istat + calcolato
+- 2026-12-23 · Domanda ai lettori: spesa per la notte di Capodanno · nessun dato
+- 2026-12-23 · Complotto del giorno: tasse più alte d'Europa · FALSA, Italia 42,6% del PIL sesta, Danimarca 45,8%, Francia 45,3%, Ue 40,4% (2024) · Eurostat

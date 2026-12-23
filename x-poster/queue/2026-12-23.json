@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2026-12-23-slot01-commercio-estero-ottobre",
+  "when": "2026-12-23T09:00:00+01:00",
+  "text": "Commercio estero, ottobre 2026: le importazioni valgono l'8,3% in più dell'anno prima, ma in quantità sono -10,1%. I prezzi all'import salgono del 12,8%. Il saldo è +913 milioni (+3.714 un anno fa).\nFonte: Istat (16/12/2026)",
+  "images": [
+   "img/2026-12-23-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-23-slot02-conto-canone",
+  "when": "2026-12-23T13:00:00+01:00",
+  "text": "Conto con canone di 3,50 € al mese: 42 € l'anno. Su una giacenza media di 2.000 €, con inflazione al 5,4%, il potere d'acquisto cala di altri 102,47 €. In tutto 144,47 €, il 7,2% dei soldi. Canone e giacenza sono ipotetici.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-23-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-23-slot03-thread-fondo-emergenza",
+  "when": "2026-12-23T17:00:00+01:00",
+  "text": "Fondo di emergenza: quanti soldi servono? Una regola empirica (non una norma) dice da 3 a 6 mesi di spese essenziali. Con 1.500 € al mese sono 4.500 € e 9.000 €. Un esempio in 6 post. (1/6)",
+  "images": [
+   "img/2026-12-23-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "2/6 Si contano solo le spese che non puoi tagliare: affitto o mutuo, bollette, spesa, trasporti, rate. Non lo stipendio. Se fanno 1.500 € al mese: 3 mesi = 4.500 €, 6 mesi = 9.000 €.",
+    "images": []
+   },
+   {
+    "text": "3/6 Mettendo da parte 150 € al mese (importo ipotetico) servono 30 mesi per arrivare a 4.500 € e 60 mesi per 9.000 €. Cioè 2 anni e mezzo o 5 anni. Per questo conta partire, anche con poco.",
+    "images": []
+   },
+   {
+    "text": "4/6 L'inflazione sposta il traguardo. Con +5,4% (Istat, novembre 2026) le spese da 1.500 € diventano 1.581 € in un anno, se tutto sale uguale. Il fondo da 4.500 € dovrebbe essere 4.743 €, quello da 9.000 € 9.486 €.",
+    "images": []
+   },
+   {
+    "text": "5/6 Un fondo di emergenza serve per essere usato subito. Per questo conta più quanto in fretta puoi averlo che quanto rende. Informazione generale, non consulenza: ognuno ha spese e rischi diversi.",
+    "images": []
+   },
+   {
+    "text": "6/6 Esempi ipotetici su spese di 1.500 € al mese. Tu quanti mesi di spese hai da parte: meno di 1, da 1 a 3, oltre 3? Rispondi con un numero.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-slot04-capodanno-spesa",
+  "when": "2026-12-23T20:00:00+01:00",
+  "text": "Ultima settimana dell'anno, domanda semplice: quanto spendi per la notte di Capodanno? Meno di 50 €, tra 50 e 100, oltre 100? E dimmi se secondo te li vale.",
+  "images": []
+ },
+ {
+  "id": "2026-12-23-slot05-complotto-tasse-piu-alte",
+  "when": "2026-12-23T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO. Si dice: \"in Italia le tasse sono le più alte d'Europa\". FALSA. Nel 2024 tasse e contributi pesano il 42,6% del PIL: Italia sesta, dietro Danimarca (45,8%), Francia e Belgio. Capisci perché circola, ma i dati dicono altro.\nFonte: Eurostat. Info generale",
+  "images": [
+   "img/2026-12-23-slot05.png"
+  ]
+ }
+]
