@@ -199,3 +199,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-23 · Thread fondo di emergenza · 1.500 €/mese: 4.500-9.000 €, 150 €/mese = 30-60 mesi, +5,4% → 4.743/9.486 € · regola empirica + Istat + calcolato
 - 2026-12-23 · Domanda ai lettori: spesa per la notte di Capodanno · nessun dato
 - 2026-12-23 · Complotto del giorno: tasse più alte d'Europa · FALSA, Italia 42,6% del PIL sesta, Danimarca 45,8%, Francia 45,3%, Ue 40,4% (2024) · Eurostat
+- 2026-12-24 · Fatturato industria e servizi ottobre 2026 · industria +0,5% m/m, +6,7% a/a valore, -1,3% volume; servizi +1,4%/-2,4% · Istat (18/12/2026)
+- 2026-12-24 · Scorporo IVA da scontrino 61 € · IVA 11 € (non 13,42 €), base 50 € · calcolato, DPR 633/1972
+- 2026-12-24 · Mito +10% poi -10% = punto di partenza · FALSO, 100 → 110 → 99, serve -9,09% · calcolato
+- 2026-12-24 · Domanda ai lettori: regali di Natale online, negozi o misto · nessun dato
+- 2026-12-24 · Complotto del giorno: le banche pagano zero sul conto e guadagnano sui prestiti · IN PARTE VERA, conti 0,20%, mutui 3,99%, credito consumo 10,78% (ago. 2026), 10.000 € → 20 € vs 399 € · Banca d'Italia (9/10/2026)
