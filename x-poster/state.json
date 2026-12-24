@@ -1287,9 +1287,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-24-slot03-mito-piu-meno-10": {
+   "ids": [
+    "2136192935251358083"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-24-slot04-regali-online": {
+   "ids": [
+    "2136192944902406536"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-24": 2
+  "2026-12-24": 4
  }
 }
