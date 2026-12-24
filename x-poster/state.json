@@ -1269,9 +1269,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-23-slot05-complotto-tasse-piu-alte": {
+   "ids": [
+    "2135893468228489441"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-23": 4
+  "2026-12-24": 1
  }
 }
