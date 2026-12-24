@@ -1276,9 +1276,20 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-24-slot01-fatturato-ottobre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-24-slot02-iva-scontrino": {
+   "ids": [
+    "2136105637838774481"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-24": 1
+  "2026-12-24": 2
  }
 }
