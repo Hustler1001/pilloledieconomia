@@ -1301,9 +1301,16 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-24-slot05-complotto-banche-tassi": {
+   "ids": [
+    "2136256484271120484"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-24": 4
+  "2026-12-25": 1
  }
 }
