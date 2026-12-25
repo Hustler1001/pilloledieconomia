@@ -1308,9 +1308,20 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-25-slot01-produzione-industriale": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-25-slot02-rate-12-mesi": {
+   "ids": [
+    "2136471600858054693"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-25": 1
+  "2026-12-25": 2
  }
 }
