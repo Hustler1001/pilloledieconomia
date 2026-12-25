@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-25-slot01-produzione-industriale",
+  "when": "2026-12-25T09:00:00+01:00",
+  "text": "Produzione industriale a ottobre 2026: +0,2% sul mese, +1,2% sull'anno (dato corretto per i giorni di lavoro). Il dato grezzo però è -1,9%: ottobre ha avuto 22 giorni lavorativi, un anno prima 23. Agosto-ottobre: -0,1%.\nFonte: Istat",
+  "images": [
+   "img/2026-12-25-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-25-slot02-rate-12-mesi",
+  "when": "2026-12-25T13:00:00+01:00",
+  "text": "Telefono da 1.200 € in 12 rate da 105 €: paghi 1.260 €, cioè 60 € in più (+5%). Messo in tasso annuo, fa circa il 9,5%. Prima di firmare, moltiplica la rata per i mesi e confronta col prezzo. Importi di esempio.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-25-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-25-slot03-thread-rendimento-reale",
+  "when": "2026-12-25T17:00:00+01:00",
+  "text": "Il tuo 2% non è 2%. Con inflazione al 5,4% (Istat, nov. 2026) e un conto che rende il 2%, il rendimento reale è -3,2%. Come si calcola, in 5 post. 1/5",
+  "images": [
+   "img/2026-12-25-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "La formula: (1 + interesse) ÷ (1 + inflazione) − 1. Qui: 1,02 ÷ 1,054 − 1 = −0,0323, cioè −3,23%. Non basta fare 5,4 − 2 = 3,4: le due variazioni si moltiplicano. 2/5",
+    "images": []
+   },
+   {
+    "text": "10.000 € al 2% diventano 10.200 € dopo un anno. Ma se i prezzi salgono del 5,4%, ciò che costava 10.000 ora ne costa 10.540. Potere d'acquisto: 10.200 ÷ 1,054 = 9.677 €. Persi 323 € in termini reali. 3/5",
+    "images": []
+   },
+   {
+    "text": "Ipotesi, non previsione: se i tassi restassero fermi 5 anni, 10.000 € al 2% diventano 11.041 € nominali, ma valgono 8.488 € di oggi. L'inflazione in realtà cambia ogni mese. 4/5",
+    "images": []
+   },
+   {
+    "text": "In breve: confronta il rendimento con l'inflazione, non solo con zero. Informazione generale, non consulenza: esempi ipotetici, e investendo si può perdere. Guardi il rendimento reale del tuo conto? Rispondi sì o no. 5/5",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-slot04-domanda-risparmio-2026",
+  "when": "2026-12-25T20:00:00+01:00",
+  "text": "Fine anno, domanda semplice: nel 2026 sei riuscito a mettere da parte più, uguale o meno soldi rispetto al 2025? Rispondi A (più), B (uguale) o C (meno). Nessun importo, solo la lettera.",
+  "images": []
+ },
+ {
+  "id": "2026-12-25-slot05-complotto-aliquota-33",
+  "when": "2026-12-25T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO: \"Se superi 28.000 € paghi il 33% su tutto\". FALSA. Il 33% vale solo sulla parte oltre soglia. Su 30.000 € imponibili: 7.100 € = 23,7% (prima delle detrazioni). Fonte: art. 11 TUIR, 2026. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-25-slot05.png"
+  ]
+ }
+]
