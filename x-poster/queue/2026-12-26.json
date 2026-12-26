@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-26-slot01-dato-commercio-dettaglio",
+  "when": "2026-12-26T09:00:00+01:00",
+  "text": "Vendite al dettaglio a ottobre 2026: +0,9% sull'anno in valore, -1,6% in volume. Si spende un po' di più ma si compra meno: la differenza (circa 2,5 punti, calcolato) sono i prezzi. Online +4,1% in valore, grande distribuzione +2,0%.\nFonte: Istat (4/12/2026)",
+  "images": [
+   "img/2026-12-26-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-26-slot02-costo-orario-smartphone",
+  "when": "2026-12-26T13:00:00+01:00",
+  "text": "Quanto lavori per uno smartphone da 800 €? Con 1.800 € netti al mese e 40 ore a settimana guadagni circa 10,38 € netti all'ora: servono 77 ore, quasi 10 giornate da 8 ore. Prima di comprare, trasforma il prezzo in ore. Importi di esempio.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-26-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-26-slot03-mito-bce-mutuo",
+  "when": "2026-12-26T17:00:00+01:00",
+  "text": "MITO: \"Se la BCE alza i tassi, la rata del mutuo sale\". FALSO col tasso fisso: resta quello del contratto. Sale solo sul variabile. Esempio: 100.000 €, 25 anni, 4% a 4,25%: rata da 527,84 a 541,74 € (+13,90 € al mese). Fonte: Banca d'Italia. Esempio calcolato, ipotetico",
+  "images": [
+   "img/2026-12-26-slot03.png"
+  ]
+ },
+ {
+  "id": "2026-12-26-slot04-domanda-spesa-ricorrente",
+  "when": "2026-12-26T20:00:00+01:00",
+  "text": "Domanda del giorno: quale spesa ricorrente paghi ogni mese e usi meno di quanto vale? A) abbonamenti B) conto/banca C) palestra D) assicurazioni E) altro. Rispondi con la lettera: una delle scelte diventa il prossimo calcolo.",
+  "images": []
+ },
+ {
+  "id": "2026-12-26-slot05-complotto-famiglie-indebitate",
+  "when": "2026-12-26T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO: \"Le famiglie italiane sono le più indebitate d'Europa\". FALSA. Debito delle famiglie 2025: Italia 36,2% del PIL, area euro 50,5%, Paesi Bassi 93,5%. Capisci perché circola, ma i dati dicono altro. Fonte: Eurostat. Informazione generale, non consulenza.",
+  "images": [
+   "img/2026-12-26-slot05.png"
+  ]
+ }
+]

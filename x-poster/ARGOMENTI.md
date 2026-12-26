@@ -209,3 +209,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-25 · Thread il tuo 2% non è 2% · -3,23% reale, 10.000 → 9.677 €, 5 anni 11.041 nominali = 8.488 reali · Istat (inflazione 5,4% nov. 2026) + calcolato, ipotetico
 - 2026-12-25 · Domanda ai lettori: risparmio 2026 vs 2025 (A/B/C) · nessun dato
 - 2026-12-25 · Complotto del giorno: oltre 28.000 € paghi il 33% su tutto · FALSA, 30.000 € → 7.100 € = 23,7% (prima delle detrazioni) · art. 11 TUIR, aliquote 2026
+- 2026-12-26 · Commercio al dettaglio ottobre 2026 · valore +0,9% a/a, volume -1,6%, online +4,1%, GDO +2,0% · Istat (4/12/2026)
+- 2026-12-26 · Quanto lavori per uno smartphone da 800 € · 1.800 € netti, 10,38 €/ora, 77 ore (~9,6 giornate) · calcolato, ipotetico
+- 2026-12-26 · Mito BCE alza i tassi e la rata sale sempre · FALSO col fisso; variabile 100.000 € 25 anni 4%→4,25%: 527,84 → 541,74 € (+13,90) · Banca d'Italia (guida mutuo) + calcolato, ipotetico
+- 2026-12-26 · Domanda ai lettori: spesa ricorrente che usi meno di quanto vale (A-E) · nessun dato
+- 2026-12-26 · Complotto del giorno: famiglie italiane più indebitate d'Europa · FALSA, Italia 36,2% del PIL, area euro 50,5%, Paesi Bassi 93,5% (2025) · Eurostat tipspd22
