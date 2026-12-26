@@ -1365,9 +1365,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-26-slot04-domanda-spesa-ricorrente": {
+   "ids": [
+    "2136948426298515884"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-26-slot05-complotto-famiglie-indebitate": {
+   "ids": [
+    "2136948437652586792"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-26": 4
+  "2026-12-26": 6
  }
 }
