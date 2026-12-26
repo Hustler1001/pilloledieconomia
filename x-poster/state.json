@@ -1344,9 +1344,23 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-26-slot01-dato-commercio-dettaglio": {
+   "ids": [
+    "2136816782845370771"
+   ],
+   "attempts": 0,
+   "done": true
+  },
+  "2026-12-26-slot02-costo-orario-smartphone": {
+   "ids": [
+    "2136816794304176416"
+   ],
+   "attempts": 0,
+   "done": true
   }
  },
  "daily": {
-  "2026-12-26": 1
+  "2026-12-26": 3
  }
 }
