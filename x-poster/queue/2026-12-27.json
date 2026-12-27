@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-27-slot01-dato-popolazione-2025",
+  "when": "2026-12-27T09:00:00+01:00",
+  "text": "Al 31 dicembre 2025 i residenti in Italia erano 58.907.354: 36.110 in meno in un anno (-0,6 per mille). L'età media sale a 47,1 anni, gli over 65 sono il 25,2%. Più anziani e meno giovani: un tema che pesa su lavoro e pensioni.\nFonte: Istat (17/12/2026)",
+  "images": [
+   "img/2026-12-27-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-27-slot02-standby-nascosto",
+  "when": "2026-12-27T13:00:00+01:00",
+  "text": "Il costo invisibile dello standby: 5 apparecchi da 5 W accesi 24 ore su 24 consumano 219 kWh all'anno. A 0,30 €/kWh (prezzo ipotetico) sono 65,70 € l'anno, senza usarli. Una ciabatta con interruttore costa poco.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-27-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-27-slot03-thread-pensioni-3-2",
+  "when": "2026-12-27T17:00:00+01:00",
+  "text": "Pensioni da gennaio 2027: rivalutazione provvisoria +3,2%. È il tasso pieno, per gli assegni fino a 2.447,40 € lordi al mese (4 volte il minimo). Cosa significa in euro? Thread.\nFonte: decreto MEF 13/11/2026",
+  "images": [
+   "img/2026-12-27-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "Esempio: pensione di 1.500 € lordi al mese. Il 3,2% sono 48 € in più: 1.548 €. Su 13 mensilità fanno 624 € lordi in un anno. Importi di esempio.\nEsempio calcolato",
+    "images": []
+   },
+   {
+    "text": "Attenzione: l'aumento è lordo. Entra nel reddito e paga l'IRPEF. Con aliquota del 23% (fino a 28.000 € l'anno) dei 48 € restano circa 37 € al mese, prima di detrazioni e addizionali. Esempio calcolato, importi ipotetici.",
+    "images": []
+   },
+   {
+    "text": "Il 3,2% è provvisorio: il decreto prevede un conguaglio quando l'Istat pubblica i dati definitivi sui prezzi del 2026. L'importo di gennaio potrebbe quindi essere aggiustato più avanti.\nFonte: MEF",
+    "images": []
+   },
+   {
+    "text": "Domanda: l'adeguamento di gennaio, per te o per un tuo familiare, copre davvero quello che si spende? Scrivi cosa è aumentato di più. Informazione generale, non consulenza.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-slot04-domanda-bilancio-2026",
+  "when": "2026-12-27T20:00:00+01:00",
+  "text": "Bilancio di fine anno, in una parola: la voce che nel 2026 ti è costata di più rispetto al 2025? Bollette, spesa, benzina, casa, altro. Rispondi nei commenti: la più votata diventa un calcolo.",
+  "images": []
+ },
+ {
+  "id": "2026-12-27-slot05-complotto-tasse-interessi",
+  "when": "2026-12-27T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO: \"Le tasse servono solo a pagare gli interessi sul debito\". FALSA. Nel 2025 interessi al 3,8% del PIL, pressione fiscale al 43,1%: circa 9 euro ogni 100 di tasse e contributi. Capisci perché circola, ma i dati dicono altro. Fonte: Istat, calcolato.",
+  "images": [
+   "img/2026-12-27-slot05.png"
+  ]
+ }
+]

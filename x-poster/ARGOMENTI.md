@@ -214,3 +214,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-26 · Mito BCE alza i tassi e la rata sale sempre · FALSO col fisso; variabile 100.000 € 25 anni 4%→4,25%: 527,84 → 541,74 € (+13,90) · Banca d'Italia (guida mutuo) + calcolato, ipotetico
 - 2026-12-26 · Domanda ai lettori: spesa ricorrente che usi meno di quanto vale (A-E) · nessun dato
 - 2026-12-26 · Complotto del giorno: famiglie italiane più indebitate d'Europa · FALSA, Italia 36,2% del PIL, area euro 50,5%, Paesi Bassi 93,5% (2025) · Eurostat tipspd22
+- 2026-12-27 · Popolazione residente 2025 · 58.907.354, -36.110, età media 47,1, over 65 25,2% · Istat (17/12/2026)
+- 2026-12-27 · Standby 5 apparecchi da 5 W · 219 kWh, 65,70 €/anno (0,30 €/kWh ipotetico) · calcolato
+- 2026-12-27 · Thread pensioni +3,2% da gennaio 2027 · 1.500 € lordi +48 € (624 €/anno su 13), netto ~37 € al 23%, conguaglio possibile · decreto MEF 13/11/2026 + calcolato, ipotetico
+- 2026-12-27 · Domanda ai lettori: voce che è costata di più nel 2026 · nessun dato
+- 2026-12-27 · Complotto del giorno: le tasse servono solo agli interessi sul debito · FALSA, interessi 3,8% PIL vs pressione fiscale 43,1%, ~9 su 100 · Istat (21/10/2026, 03/04/2026) + calcolato
