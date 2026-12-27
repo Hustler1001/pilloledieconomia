@@ -1385,6 +1385,15 @@
    "ids": []
   },
   "2026-12-27-slot02-standby-nascosto": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-27-slot03-thread-pensioni-3-2": {
+   "ids": [],
+   "attempts": 1,
+   "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+  },
+  "2026-12-27-slot04-domanda-bilancio-2026": {
    "ids": [],
    "attempts": 1,
    "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
