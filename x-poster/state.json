@@ -1379,9 +1379,18 @@
    ],
    "attempts": 0,
    "done": true
+  },
+  "2026-12-27-slot01-dato-popolazione-2025": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-27-slot02-standby-nascosto": {
+   "ids": [],
+   "attempts": 1,
+   "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
   }
  },
  "daily": {
-  "2026-12-26": 6
+  "2026-12-27": 0
  }
 }
