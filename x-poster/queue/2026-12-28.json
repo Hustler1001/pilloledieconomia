@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2026-12-28-slot01-dato-prezzi-produzione-novembre",
+  "when": "2026-12-28T09:00:00+01:00",
+  "text": "Prezzi alla produzione dell'industria a novembre: +0,3% su ottobre, +15,2% su un anno. Sul mercato interno +19,4%, con energia elettrica e gas a +50,3%. Escluso l'energia l'aumento è +3,6%.\nFonte: Istat (22/12/2026)",
+  "images": [
+   "img/2026-12-28-slot01.png"
+  ]
+ },
+ {
+  "id": "2026-12-28-slot02-prelievi-commissione",
+  "when": "2026-12-28T13:00:00+01:00",
+  "text": "Prelievo con commissione ipotetica di 2 €. Due volte a settimana: 104 prelievi, 208 € l'anno. Una volta sola, con la stessa somma: 104 €. Il risparmio è 104 € senza rinunciare a nulla, solo organizzandosi.\nEsempio calcolato",
+  "images": [
+   "img/2026-12-28-slot02.png"
+  ]
+ },
+ {
+  "id": "2026-12-28-slot03-thread-produttori-consumatori",
+  "when": "2026-12-28T17:00:00+01:00",
+  "text": "I prezzi alla produzione salgono del 15,2%, quelli al consumo del 5,4%. Perché due numeri così diversi? Thread.\nFonte: Istat (novembre 2026)",
+  "images": [
+   "img/2026-12-28-slot03.png"
+  ],
+  "thread": [
+   {
+    "text": "Sono due misure diverse. Prezzi alla produzione: quanto incassano le imprese industriali vendendo i prodotti. Prezzi al consumo: quanto pagano le famiglie al negozio. In mezzo ci sono margini, trasporti, tasse e tempi di trasmissione.",
+    "images": []
+   },
+   {
+    "text": "Il grosso del salto viene dall'energia: elettricità e gas +50,3% sul mercato interno. Escluso l'energia, i prezzi alla produzione crescono del 3,6%. Il +15,2% totale è quindi trascinato da una sola voce.\nFonte: Istat",
+    "images": []
+   },
+   {
+    "text": "Esempio: un'azienda spende 1.000 € di cui 300 di energia e 700 altro. Energia +50,3% = +150,90 €, altro +3,6% = +25,20 €. Totale +176,10 €, cioè +17,6%. Importi ipotetici.\nEsempio calcolato",
+    "images": []
+   },
+   {
+    "text": "Sul lato famiglie, a novembre l'inflazione è +5,4%, ma il carrello della spesa è +2,2% e l'inflazione di fondo +1,7%. A pesare di più sono gli energetici. Il resto dei prezzi sale molto meno.\nFonte: Istat (16/12/2026)",
+    "images": []
+   },
+   {
+    "text": "Domanda: nella tua spesa di dicembre cosa è salito di più, energia o cibo? Scrivilo nei commenti. Informazione generale, non consulenza.",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-slot04-domanda-disdetta",
+  "when": "2026-12-28T20:00:00+01:00",
+  "text": "Quale abbonamento o servizio hai disdetto nel 2026 senza rimpianti? Streaming, palestra, telefono, assicurazione, altro. Scrivilo nei commenti: in tanti ne hanno uno da tagliare.",
+  "images": []
+ },
+ {
+  "id": "2026-12-28-slot05-complotto-inflazione-truccata",
+  "when": "2026-12-28T22:00:00+01:00",
+  "text": "COMPLOTTO DEL GIORNO: \"L'inflazione ufficiale è truccata\". MANCA IL CONTESTO. Il paniere Istat 2026 ha 531 prodotti e circa 27 milioni di prezzi al mese dai dati scanner della GDO, con regole Ue comuni. Il tuo carrello può differire. Capisci perché circola. Fonte: Istat",
+  "images": [
+   "img/2026-12-28-slot05.png"
+  ]
+ }
+]

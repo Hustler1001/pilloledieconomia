@@ -219,3 +219,8 @@ Una riga per post: data · tema · numero/fonte. Non ripetere lo stesso tema pri
 - 2026-12-27 · Thread pensioni +3,2% da gennaio 2027 · 1.500 € lordi +48 € (624 €/anno su 13), netto ~37 € al 23%, conguaglio possibile · decreto MEF 13/11/2026 + calcolato, ipotetico
 - 2026-12-27 · Domanda ai lettori: voce che è costata di più nel 2026 · nessun dato
 - 2026-12-27 · Complotto del giorno: le tasse servono solo agli interessi sul debito · FALSA, interessi 3,8% PIL vs pressione fiscale 43,1%, ~9 su 100 · Istat (21/10/2026, 03/04/2026) + calcolato
+- 2026-12-28 · Prezzi alla produzione novembre 2026 · +0,3% m/m, +15,2% a/a, interno +19,4%, energia elettrica e gas +50,3%, senza energia +3,6% · Istat (22/12/2026)
+- 2026-12-28 · Commissione prelievo 2 € due volte a settimana · 208 € vs 104 € l'anno, -104 € · calcolato, ipotetico
+- 2026-12-28 · Thread produttori vs consumatori · 15,2% vs 5,4%; 1.000 € (300 energia +50,3%, 700 altro +3,6%) = +176,10 € (+17,6%); carrello +2,2%, fondo +1,7% · Istat (22/12 e 16/12/2026) + calcolato, ipotetico
+- 2026-12-28 · Domanda ai lettori: abbonamento o servizio disdetto nel 2026 · nessun dato
+- 2026-12-28 · Complotto del giorno: l'inflazione ufficiale è truccata · MANCA IL CONTESTO, 531 prodotti, ~27 mln quotazioni scanner GDO al mese, 80 comuni, Reg. UE 2016/792 · Istat nota paniere 2026
