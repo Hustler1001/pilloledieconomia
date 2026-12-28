@@ -1393,17 +1393,15 @@
    "ids": []
   },
   "2026-12-27-slot04-domanda-bilancio-2026": {
-   "ids": [],
-   "attempts": 2,
-   "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   },
   "2026-12-27-slot05-complotto-tasse-interessi": {
-   "ids": [],
-   "attempts": 1,
-   "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
   }
  },
  "daily": {
-  "2026-12-27": 0
+  "2026-12-28": 0
  }
 }
