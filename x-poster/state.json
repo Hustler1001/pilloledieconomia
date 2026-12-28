@@ -1401,11 +1401,23 @@
    "ids": []
   },
   "2026-12-28-slot01-dato-prezzi-produzione-novembre": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-28-slot02-prelievi-commissione": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-28-slot03-thread-produttori-consumatori": {
+   "failed": "troppo in ritardo, saltato",
+   "ids": []
+  },
+  "2026-12-28-slot04-domanda-disdetta": {
    "ids": [],
    "attempts": 1,
    "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
   },
-  "2026-12-28-slot02-prelievi-commissione": {
+  "2026-12-28-slot05-complotto-inflazione-truccata": {
    "ids": [],
    "attempts": 1,
    "last_error": "403 {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
